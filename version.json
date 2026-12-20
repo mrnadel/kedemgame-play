@@ -1,1 +1,1 @@
-{"build": "a929f7161f30", "commit": "69f7b468e508f783884d6af5f26f5a6fe8f1e29a", "changes": ["Desert sand fade redone from measured mockup statistics: 15-tone ramp, ragged stretched-noise tone steps, spec"]}
+{"build": "9aaa94909ae3", "commit": "658fe66fda3079297a13dc6130e0e1b13ccef898", "changes": ["partscut --segment: cut the concept animal itself into rig parts (neutral pose = concept, 0 px), hidden underf", "tools/README.md: regenerated index", "Palms v5: leaflet-block fronds (lime ramp), ring-band trunk, doum from several small fans and dead-fan skirt"]}
