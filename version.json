@@ -1,1 +1,1 @@
-{"build": "627bcf886924", "commit": "335e587b232b0d1b90769d36444fa7bc82299bdd", "changes": ["H1 step 2: keep the old melee reach exactly (outer radius = last 2 px sample), reachaudit sword/spear/mace unc", "H1 step 2: Hit shapes (exact arc/circle/ring/capsule/box test), one shape for drawing and damage: melee/cone a"]}
+{"build": "024f3ab1e297", "commit": "5d61024c4cb0053bdbb10e5ca51fed6292e9d020", "changes": ["Parts assembly path: partscut --rig/--assemble (parent tree, z draw order, per-part scale, seam pixels, one ou"]}
