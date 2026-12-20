@@ -1,1 +1,1 @@
-{"build": "a43943de56ef", "commit": "09677801ca435b8ecf06d8652abdb38faab68226", "changes": ["Revert the bear family to the previous bear (070b6b3b): the cut-parts bear failed its look gate (0.68 of 0.80)"]}
+{"build": "627bcf886924", "commit": "335e587b232b0d1b90769d36444fa7bc82299bdd", "changes": ["H1 step 2: keep the old melee reach exactly (outer radius = last 2 px sample), reachaudit sword/spear/mace unc", "H1 step 2: Hit shapes (exact arc/circle/ring/capsule/box test), one shape for drawing and damage: melee/cone a"]}
