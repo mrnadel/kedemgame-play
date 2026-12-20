@@ -1,1 +1,1 @@
-{"build": "f403d88c5c3e", "commit": "a8ced414a841b59d6953789e044c8117722e7d33", "changes": ["merge", "Spider rig: own visual jitter generator (lint ratchet)", "Spiders: one rig for all, stance fix (no leg bunching), web-spider spit + live splash webs, tests, audit, GIFs"]}
+{"build": "2223801da05b", "commit": "afb02fc0ebd90ec9a209939c8c37daf4377898c3", "changes": ["tools/README.md: regenerated index", "bears: stronger hurt flinch with fur flare, thinner wrists, lighter far legs, higher paw lift; rebaked"]}
