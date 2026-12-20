@@ -1,1 +1,1 @@
-{"build": "b7d2c39a8a4a", "commit": "567c919893972e1165872f89e0e92535d6f5142f", "changes": ["The world giant (Old Tree) is a generated tree: giant skeleton at its own height, adopted when made in play; h"]}
+{"build": "ff726c94b0b4", "commit": "8b6f95a0083d3820a7f2bca91e5ec5c492d10108", "changes": ["blend_render.js description line for the lint ratchet", "GEN 37: generic terrain blend (every ground join dithers, blend_game.js + blendaudit) and lit desert sand (no "]}
