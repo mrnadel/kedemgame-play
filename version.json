@@ -1,1 +1,1 @@
-{"build": "3ae665563b05", "commit": "db6d10049260f72d69175ad5c4836d417bd9f25d", "changes": ["C3f: special plants read hp from their Living rows (new Living.lazy, bsLazy is a call of it); specials adapter"]}
+{"build": "0a94e84cd867", "commit": "927ade0e87e6223790b23a0129f2671c1d959f73", "changes": ["C3d: Actors read hittable hp and loot from their Living rows (75 hand rows, Living.lazy at first spawn); actor"]}
