@@ -1,1 +1,1 @@
-{"build": "a7f6c68683aa", "commit": "574e0e032dc3f858a4b7944dc6f1e646958ac573", "changes": ["Desert sand: splotchy fade into black like the mockups (blob noise + dither inside the sand skin, light grain "]}
+{"build": "a43943de56ef", "commit": "09677801ca435b8ecf06d8652abdb38faab68226", "changes": ["Revert the bear family to the previous bear (070b6b3b): the cut-parts bear failed its look gate (0.68 of 0.80)"]}
