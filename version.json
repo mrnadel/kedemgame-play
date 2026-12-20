@@ -1,1 +1,1 @@
-{"build": "becfdc9d5490", "commit": "b7b41092fa1cf5333f38db6a1eda2c0f98b0e475", "changes": ["BOT-MEM: the play bot's browser died at 2500 MB: ship record read per frame made 6.6 GB of garbage (__rdShipRe"]}
+{"build": "a7f6c68683aa", "commit": "574e0e032dc3f858a4b7944dc6f1e646958ac573", "changes": ["Desert sand: splotchy fade into black like the mockups (blob noise + dither inside the sand skin, light grain "]}
