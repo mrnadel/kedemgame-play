@@ -1,1 +1,1 @@
-{"build": "0a94e84cd867", "commit": "927ade0e87e6223790b23a0129f2671c1d959f73", "changes": ["C3d: Actors read hittable hp and loot from their Living rows (75 hand rows, Living.lazy at first spawn); actor"]}
+{"build": "cc9140c67e05", "commit": "b8dc42f2392907c058531f4b8dfc5ce8be9b7159", "changes": ["C3g: the legends roster is adopted (view 'legend', 19 hand rows); LG_ROSTER reads hp, home, night, loot from t"]}
