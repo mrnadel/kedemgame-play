@@ -1,1 +1,1 @@
-{"build": "ff726c94b0b4", "commit": "8b6f95a0083d3820a7f2bca91e5ec5c492d10108", "changes": ["blend_render.js description line for the lint ratchet", "GEN 37: generic terrain blend (every ground join dithers, blend_game.js + blendaudit) and lit desert sand (no "]}
+{"build": "3ae665563b05", "commit": "db6d10049260f72d69175ad5c4836d417bd9f25d", "changes": ["C3f: special plants read hp from their Living rows (new Living.lazy, bsLazy is a call of it); specials adapter"]}
