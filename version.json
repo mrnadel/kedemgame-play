@@ -1,1 +1,1 @@
-{"build": "c9592a9234f1", "commit": "1f4cfb74b5826bf336ea9fa58d37001e28e9b4e7", "changes": ["Fix crash: checkTreeOwned on a tree with no box (failed sapling regrow) blanked the game"]}
+{"build": "ec29d6972ff4", "commit": "a37a6b823e40c3d2537579c63f98e3ae4b8773bd", "changes": ["Windows are see-through: their glass shows the sky and backdrop behind instead of opaque paint", "Platforms hold on a back wall, and keep going over open air while joined to a platform", "Plan: wave 10 cloud brief"]}
