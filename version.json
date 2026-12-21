@@ -1,1 +1,1 @@
-{"build": "7e1fc79d2267", "commit": "233a00d143d0b35414a8cc33c55b6f90e36d4335", "changes": ["Windows are background: the player no longer stands on a placed window's panes (feedback 20261221-192413)"]}
+{"build": "c9592a9234f1", "commit": "1f4cfb74b5826bf336ea9fa58d37001e28e9b4e7", "changes": ["Fix crash: checkTreeOwned on a tree with no box (failed sapling regrow) blanked the game"]}
