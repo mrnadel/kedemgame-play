@@ -1,1 +1,1 @@
-{"build": "5f00953681a7", "commit": "6a92208f9aedb9dd71addac1ab6534bb526184dc", "changes": ["P2 batch 6: Steps carry 8 arguments; markDirty, mvfPhys, itemsHeld, cbSweep, Gear.drawFront, Mobs.update, Item", "H1 step 3 part 2: inline hit tests 20 -> 0, Taken Light beam on Hit.test, audit ignores the weapon in hand for"]}
+{"build": "a69d5398f96b", "commit": "c30a1f97c62f9a4218bb29552ba291219f15f466", "changes": ["Old Tree polish: thinner bole, first limbs low above the door, balanced 4/6 limbs, shorter thick roots (no loo"]}
