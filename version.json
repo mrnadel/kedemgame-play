@@ -1,1 +1,1 @@
-{"build": "18ad825d186f", "commit": "946876704586f58c1b648a5d33b7d060d8f04fe6", "changes": ["C10 round 2: per-foot ground profile, take-off in-betweens, tusker retime, gallop audit rule"]}
+{"build": "ce344c582f52", "commit": "6ec0c450536c296670fbc57923971f8a52286f57", "changes": ["Giant on a slope: the bole runs down its own DIP px and the stamp keeps what stands above the local ground (so", "BOT-MEM-3: bugs.md result (renderer deaths are the container cgroup OOM), membudget peak 2300 / frame 2.5 from"]}
