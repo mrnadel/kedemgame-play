@@ -1,1 +1,1 @@
-{"build": "cc98cc2d4188", "commit": "eb7d12da2e942b2a8c0e9df78cac5edcd336d8db", "changes": ["P3: cbDeath becomes a step table (uifix2_glue folded into deathrecap_game); 7 glue/fix files renamed after wha", "P3: ratchet on glue and fix files in src/game (23)", "P2: plan entry for batches 6-8, exceptions with reasons, per-call cost, play bot"]}
+{"build": "83e599d6d30f", "commit": "010e587e36d5101e5780cd95a2d09f019395b826", "changes": ["P3: the other 15 glue and fix files renamed after what they are; plan entry and rule"]}
