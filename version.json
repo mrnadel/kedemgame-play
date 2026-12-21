@@ -1,1 +1,1 @@
-{"build": "262c1fcd74c7", "commit": "1a21d6c736de27f5fe45d07259e85e6fbf77e549", "changes": ["P2 batch 3: evOver, cmpShape, cmpFinish, thrLoose, vlFrameKey, lfFrame, lgStep, lgHit, cvUsed, fuBreak become "]}
+{"build": "b2765811a768", "commit": "2430bf2e9e4a270074e266b40d60a2b264546bb7", "changes": ["P2 batch 4: calmOcc, bsMove, mvfGrav, fuUpdate, bkitTick, bkitGhost, cyDrawGlow, bsDraw, campPrompt, itemsSele"]}
