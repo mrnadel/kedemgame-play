@@ -1,1 +1,1 @@
-{"build": "657b5eb05ded", "commit": "4702dcb6ea7f3fd82451bdde8bc0506d2aadae80", "changes": ["World map: canvas sized to the viewport (no stretch on phones); feedback button floats over the map on touch ("]}
+{"build": "0810f43be59b", "commit": "817f79e3a33229bb45cfdfe992497c02c2b69ee9", "changes": ["Sublands pools: skewed natural bowl with sloped banks instead of a square pit (fb 20261221-165105)"]}
