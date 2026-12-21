@@ -1,1 +1,1 @@
-{"build": "b1b2ba4c7860", "commit": "0f96ea6593c331e9dd0ee083fd28839ea67adb52", "changes": ["P2 batch 7a: Combat.drawHeld, cbStrike, cbOnHit, fuHit become step tables; 63 patches left over the cap"]}
+{"build": "ad379794feb6", "commit": "c441e34a3d00d87289802049a266c557db2dacea", "changes": ["P2 batch 8: update, interact, frame, render become step tables (each patch proven to target the one global); 2"]}
