@@ -1,1 +1,1 @@
-{"build": "85d420b8e842", "commit": "487a63dc567275c32ec5d3ca6b6acbadbf2089cd", "changes": ["Doum palm: forked trunk (2-4 heads), compact dome of overlapping stiff fan leaves; planted sparser in oases an", "Bridge camp set piece is no longer placed by world gen (fb 20261221-065844)"]}
+{"build": "ac037e881e8d", "commit": "7cd9fc01f0ff8534b6f6effd719fc8807ee94f0b", "changes": ["Story slot boots: guard every file that reads RDX or a journey-only item; bootcheck and mtree_all use the real"]}
