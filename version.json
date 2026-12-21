@@ -1,1 +1,1 @@
-{"build": "0810f43be59b", "commit": "817f79e3a33229bb45cfdfe992497c02c2b69ee9", "changes": ["Sublands pools: skewed natural bowl with sloped banks instead of a square pit (fb 20261221-165105)"]}
+{"build": "9b2c643b1902", "commit": "500d412a3a2240ba054910a16ebedd4aa1eff2b2", "changes": ["Saved trees keep their crowns: the build-time anchor no longer drops trees redrawn for a load or a lazy build "]}
