@@ -1,1 +1,1 @@
-{"build": "83e599d6d30f", "commit": "010e587e36d5101e5780cd95a2d09f019395b826", "changes": ["P3: the other 15 glue and fix files renamed after what they are; plan entry and rule"]}
+{"build": "9ba1248cbb7b", "commit": "7f551daf38d1881287c2743699f89f2f8a722ac5", "changes": ["BOT-MEM-3: lint: the generate mark goes through window", "BOT-MEM-3: bot batches 300 frames and collects after each; generate stages and WorldMem MB in the 2 s memory l", "P3: ratchet counts extendFn on a function another file defines (1292)", "P3: proof lines (scenario hash, play bot)"]}
