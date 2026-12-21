@@ -1,1 +1,1 @@
-{"build": "d066644ea6cd", "commit": "6b5adf1a01b6669e1496f4f018079afe15e9cfb9", "changes": ["Waypoint pins shine a beam of light into the sky (fb 20261221-163807)", "Wild hawk on its rock flies off when you come near without bait (fb 20261221-163138)"]}
+{"build": "f812deab9f44", "commit": "b30b3800810862131184ded7d7507119b3347797", "changes": ["Left craft strip stays clear of other HUD and the notch on phones (fb 20261221-165027)", "place2: free-bed fuPlace bug, lamp_moon furniture row and item, placeall use-hook path, drawbridge harness pos"]}
