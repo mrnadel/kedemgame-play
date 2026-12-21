@@ -1,1 +1,1 @@
-{"build": "a5237be33e8a", "commit": "aed24180fd0b8000d58b07aa853572277f8df3ff", "changes": ["Feedback panel: every hidden child process gets stdin=DEVNULL (WinError 6 broke the report check and auto star", "Ice strider: owner-picked look target (Sonnet 5.6 test frame, 35x44) for the /mob redo"]}
+{"build": "7e1fc79d2267", "commit": "233a00d143d0b35414a8cc33c55b6f90e36d4335", "changes": ["Windows are background: the player no longer stands on a placed window's panes (feedback 20261221-192413)"]}
