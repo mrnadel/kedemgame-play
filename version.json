@@ -1,1 +1,1 @@
-{"build": "da9865391d5f", "commit": "4dcb18e3b952e9009c1b4665768385cbe1ec33f1", "changes": ["cavedeco: bake each column bucket as canvases of at most 4096 rows, draw from the right tile"]}
+{"build": "2bf4355803cb", "commit": "392fed9f334f64eed59cb2d87e75d2cdca6d85b4", "changes": ["save: a save that passes its time limit no longer switches the healthy worker off for the session", "docs(perf): tall cave canvases fixed, the save warning explained"]}
