@@ -1,1 +1,1 @@
-{"build": "6ed0f0dd72e8", "commit": "d8862f22ec30843646e902f1a3c5b960098bdab7", "changes": ["P2 batch 5: chLoot, thrDamage, cbShots, tsGlow, xrayFol, carveArc, gearLuck, rtGen, cmpTG, generate become Ste"]}
+{"build": "c1916a8e8e40", "commit": "1eb3e754031bd6f8910e1ce7ed81a1fc34492e3d", "changes": ["BOT-MEM-3: a load decodes the world's big arrays in place (no 400 MB decoded copy beside the new world), save ", "P2: plan entry with proof, count left (204) and the functions that need more arguments, methods or a scope loo"]}
