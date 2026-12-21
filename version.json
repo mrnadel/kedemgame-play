@@ -1,1 +1,1 @@
-{"build": "f812deab9f44", "commit": "b30b3800810862131184ded7d7507119b3347797", "changes": ["Left craft strip stays clear of other HUD and the notch on phones (fb 20261221-165027)", "place2: free-bed fuPlace bug, lamp_moon furniture row and item, placeall use-hook path, drawbridge harness pos"]}
+{"build": "657b5eb05ded", "commit": "4702dcb6ea7f3fd82451bdde8bc0506d2aadae80", "changes": ["World map: canvas sized to the viewport (no stretch on phones); feedback button floats over the map on touch ("]}
