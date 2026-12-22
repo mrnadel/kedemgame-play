@@ -1,1 +1,1 @@
-{"build": "af119fa16644", "commit": "051d336b293f68dcde2c35eb8b26e5dbbc306a12", "changes": ["Dead mobs crumble in their own colours instead of a pale striped ghost; skill: a recolour is not another mob"]}
+{"build": "900942dd6dd6", "commit": "83ba2d10630d0d362c35932186d5d890940df341", "changes": ["Scenes take the rock of their layer, fit or stay out, few per map; the map after a load is right", "Docs: every monster scored on how it looks, worst first"]}
