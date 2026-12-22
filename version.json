@@ -1,1 +1,1 @@
-{"build": "cf93a6a03990", "commit": "599cff8f6a295dc063bf375483ce3583f8c7943b", "changes": ["Spawn homes: driver no longer throws on a kind without a mob or sea table; farmcheck names actors and critters", "Spawn homes lane 1: a built spider nest strings webs its spiders live on"]}
+{"build": "7bc1a0db36a4", "commit": "234423adf43a263d1e555b23e04ec83b8f4ce8a8", "changes": ["Woolly rhino: cut rig of its concept, short sight, horn charge and gore", "Spawn homes: lanes 1 and 8 done", "Spawn homes lane 4: the meadow's 17 kinds come to a built home"]}
