@@ -1,1 +1,1 @@
-{"build": "5ec1bc819b9d", "commit": "ae262c1437ee397609a4cebe3f22bea553c23c5c", "changes": ["Perf: 144 Hz mode runs slow systems at half rate; GL2D upload tracing", "Wind: a tree felled between list refreshes no longer crashes the leaf tear"]}
+{"build": "3e70fad7b485", "commit": "eb2592165787bc771d2b1b42eaca815cf1d0be1d", "changes": ["Perf: light shafts baked once per shape; HUD every 2nd frame at 144 Hz"]}
