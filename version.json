@@ -1,1 +1,1 @@
-{"build": "3e70fad7b485", "commit": "eb2592165787bc771d2b1b42eaca815cf1d0be1d", "changes": ["Perf: light shafts baked once per shape; HUD every 2nd frame at 144 Hz"]}
+{"build": "5f81b11f78a0", "commit": "cb7b158f1587c6bb30da79ca6fcf91f67b6fb66e", "changes": ["Perf: furniture by x range (fuInX), cached window list", "Tool index: cathedral_px.py", "Flags are real low-res cloth that tears, the great bell hangs on the live chain, new window and bell art"]}
