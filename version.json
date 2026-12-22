@@ -1,1 +1,1 @@
-{"build": "a244ae912dd5", "commit": "84f960ea1d8fb32018aba67b8fd9f62651042392", "changes": ["tools/README.md: regenerate", "Perf: wall shadows work only on the box they touch, light sum kept per pixel (same pixels)", "Wild plan: one hunting station per age marks its beasts (owner)"]}
+{"build": "af119fa16644", "commit": "051d336b293f68dcde2c35eb8b26e5dbbc306a12", "changes": ["Dead mobs crumble in their own colours instead of a pale striped ghost; skill: a recolour is not another mob"]}
