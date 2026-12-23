@@ -1,1 +1,1 @@
-{"build": "1c9ec42df44c", "commit": "6495ee3693f22c9b2cf21af1d4171de6c73ece99", "changes": ["Effect pictures: drawn 3 to 4 times faster on two kept grids; a full store drops only its oldest pictures", "Handover: the queue of effect families after the chests", "bugs: the w35-b home sky hole is the meadow one, closed"]}
+{"build": "f9fb8465dd66", "commit": "d7075b048769d5c6462ecea702e9002a191878ac", "changes": ["Monsters stand on the ground again: a body whose soles stood on the left-out black line is set one row lower ("]}
