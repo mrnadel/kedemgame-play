@@ -1,1 +1,1 @@
-{"build": "2a631458cf66", "commit": "580c23eff93d06edc05d8ec21eca87f6bd1b6eb1", "changes": ["Feedback reports hold no co-op id, secret, code or friends", "fxhitaudit: trials start without a carried-over combo, second pass on a fresh page; baseline empty", "prog_keepers waits for the opening; the first-day test results written down"]}
+{"build": "575fed50304c", "commit": "40615713728bf1f7b5a96791ca78a7efc05c6453", "changes": ["Tool list: feedbackprivacy.js", "Co-op, after the fourth review: crystals, light, embers, post and chain in every window; the cave spider bites"]}
