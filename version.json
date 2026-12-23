@@ -1,1 +1,1 @@
-{"build": "5ed92ace895d", "commit": "9402d0bac336e5a47c228903f2b5b481f659a715", "changes": ["bugs.md: projaudit and weaponaudit results of the wave 35 run", "Trees taken out of the world leave the draw list too, once, after world making"]}
+{"build": "85fe303621b1", "commit": "5b8b41b906d34fd382b4f24c0814a09c756eb758", "changes": ["Chest openings drawn by hand: star, splinters, ring, rays, shaft, loot and dust, three rounds", "Home world: a cave opening shut by the ring meadow gets a back wall, no bare sky pocket"]}
