@@ -1,1 +1,1 @@
-{"build": "f9fb8465dd66", "commit": "d7075b048769d5c6462ecea702e9002a191878ac", "changes": ["Monsters stand on the ground again: a body whose soles stood on the left-out black line is set one row lower ("]}
+{"build": "00665608ac5d", "commit": "776ac54fbbddc3588c9735469f59ce53b3605b50", "changes": ["Handover: worn gear of the first ages", "Tool index: tin_mole_dead.py", "Bag: a full bag no longer counts locked rows as room; keeper test waits on game time; second whole-game round ", "Tin mole: dead frame with the head down, eye shut and the star nose limp on the ground"]}
