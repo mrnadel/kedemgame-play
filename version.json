@@ -1,1 +1,1 @@
-{"build": "4ea201d43d07", "commit": "34183bd63109412b9114fdcd34e32aea44fe47b1", "changes": ["Fog setting on one line (lint: 1000 lines)", "Unlit caves are pitch black: fog, layer ambient and ore no longer glow without a light"]}
+{"build": "8edb5f29ced0", "commit": "a83cdcf6ed5211c6ac63831dbaaee06e2812e73b", "changes": ["Tool index up to date", "No black line round wild animals, spiders, worms, small animals and the Riftwarden either; lineaudit keeps it "]}
