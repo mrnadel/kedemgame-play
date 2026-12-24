@@ -1,1 +1,1 @@
-{"build": "caa39e41029b", "commit": "0b27007f29efa3ddfbcdc79f98aa50f05d4d7c08", "changes": ["Roadmap: one trade window, then clan camps", "Shrines stand on level ground: search 480 px for it, else the gentlest footing (feedback 20261224-205029)"]}
+{"build": "048a0c62c679", "commit": "f051da01528b34577891a4c325cc682edc1e536d", "changes": ["Double click: the second press lays the thing back in its own slot, whatever lies under the pointer by then"]}
