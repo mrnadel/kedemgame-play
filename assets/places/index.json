@@ -14,7 +14,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 18849
+   "bytes": 18849,
+   "age": "own"
   },
   "landmark.1": {
    "id": "landmark",
@@ -29,7 +30,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 31602
+   "bytes": 31602,
+   "age": "own"
   },
   "landmark.2": {
    "id": "landmark",
@@ -44,7 +46,8 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 25209
+   "bytes": 25209,
+   "age": "own"
   },
   "p1": {
    "id": "p1",
@@ -62,7 +65,8 @@
    "bytes": 60385,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "p10": {
    "id": "p10",
@@ -80,7 +84,8 @@
    "bytes": 31416,
    "form": "",
    "wonder": "ug:forest_mine",
-   "screens": 5
+   "screens": 5,
+   "age": "later"
   },
   "p11": {
    "id": "p11",
@@ -98,7 +103,8 @@
    "bytes": 21501,
    "form": "",
    "wonder": "mon:shrine",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "p12": {
    "id": "p12",
@@ -116,7 +122,8 @@
    "bytes": 24330,
    "form": "",
    "wonder": "ug:jungle_platforms",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "p13": {
    "id": "p13",
@@ -134,7 +141,8 @@
    "bytes": 36872,
    "form": "",
    "wonder": "ruin:colonnade",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "p14": {
    "id": "p14",
@@ -152,7 +160,8 @@
    "bytes": 32524,
    "form": "",
    "wonder": "lf:bluffs",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "p2": {
    "id": "p2",
@@ -170,7 +179,8 @@
    "bytes": 29548,
    "form": "",
    "wonder": "mon:forge",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "p3": {
    "id": "p3",
@@ -188,7 +198,8 @@
    "bytes": 41482,
    "form": "",
    "wonder": "camp:knoll",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "p4": {
    "id": "p4",
@@ -206,7 +217,8 @@
    "bytes": 69958,
    "form": "long",
    "wonder": "form:long",
-   "screens": 36
+   "screens": 36,
+   "age": "own"
   },
   "p5": {
    "id": "p5",
@@ -224,7 +236,8 @@
    "bytes": 54365,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "p6": {
    "id": "p6",
@@ -242,7 +255,8 @@
    "bytes": 39341,
    "form": "",
    "wonder": "lf:mountain",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "p7": {
    "id": "p7",
@@ -260,7 +274,8 @@
    "bytes": 35057,
    "form": "",
    "wonder": "ruin:wall",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "p8": {
    "id": "p8",
@@ -278,7 +293,8 @@
    "bytes": 40484,
    "form": "canyon",
    "wonder": "form:canyon",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "p9": {
    "id": "p9",
@@ -296,7 +312,8 @@
    "bytes": 40229,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_1p0": {
    "id": "r0_1p0",
@@ -314,7 +331,8 @@
    "bytes": 25434,
    "form": "",
    "wonder": "mon:shrine",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r0_1p1": {
    "id": "r0_1p1",
@@ -332,7 +350,8 @@
    "bytes": 21207,
    "form": "",
    "wonder": "ug:desert_mineshaft",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_1p10": {
    "id": "r0_1p10",
@@ -350,7 +369,8 @@
    "bytes": 43452,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r0_1p11": {
    "id": "r0_1p11",
@@ -368,7 +388,8 @@
    "bytes": 63219,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r0_1p2": {
    "id": "r0_1p2",
@@ -386,7 +407,8 @@
    "bytes": 13342,
    "form": "",
    "wonder": "lf:canyon",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_1p3": {
    "id": "r0_1p3",
@@ -404,7 +426,8 @@
    "bytes": 33752,
    "form": "",
    "wonder": "ruin:bones:tusker",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r0_1p4": {
    "id": "r0_1p4",
@@ -422,7 +445,8 @@
    "bytes": 20320,
    "form": "",
    "wonder": "oasis",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r0_1p5": {
    "id": "r0_1p5",
@@ -440,7 +464,8 @@
    "bytes": 20129,
    "form": "",
    "wonder": "lf:lake",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_1p6": {
    "id": "r0_1p6",
@@ -458,7 +483,8 @@
    "bytes": 22280,
    "form": "",
    "wonder": "lf:hoodoos",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r0_1p7": {
    "id": "r0_1p7",
@@ -476,7 +502,8 @@
    "bytes": 45772,
    "form": "canyon",
    "wonder": "form:canyon",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r0_1p8": {
    "id": "r0_1p8",
@@ -494,7 +521,8 @@
    "bytes": 19722,
    "form": "",
    "wonder": "lf:overhang",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_1p9": {
    "id": "r0_1p9",
@@ -512,7 +540,8 @@
    "bytes": 23556,
    "form": "",
    "wonder": "camp:knoll",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_2p0": {
    "id": "r0_2p0",
@@ -530,7 +559,8 @@
    "bytes": 37619,
    "form": "",
    "wonder": "ug:forest_grotto",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r0_2p1": {
    "id": "r0_2p1",
@@ -548,7 +578,8 @@
    "bytes": 69317,
    "form": "long",
    "wonder": "form:long",
-   "screens": 43
+   "screens": 43,
+   "age": "later"
   },
   "r0_2p10": {
    "id": "r0_2p10",
@@ -566,7 +597,8 @@
    "bytes": 21690,
    "form": "",
    "wonder": "ug:jungle_platforms",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_2p11": {
    "id": "r0_2p11",
@@ -584,7 +616,8 @@
    "bytes": 42462,
    "form": "",
    "wonder": "giant",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_2p12": {
    "id": "r0_2p12",
@@ -602,7 +635,8 @@
    "bytes": 20199,
    "form": "",
    "wonder": "ug:jungle_treehouse",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_2p13": {
    "id": "r0_2p13",
@@ -620,7 +654,8 @@
    "bytes": 25382,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_2p2": {
    "id": "r0_2p2",
@@ -638,7 +673,8 @@
    "bytes": 23111,
    "form": "",
    "wonder": "mon:sanctum",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_2p4": {
    "id": "r0_2p4",
@@ -656,7 +692,8 @@
    "bytes": 17505,
    "form": "",
    "wonder": "ruin:bones:skull",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_2p5": {
    "id": "r0_2p5",
@@ -674,7 +711,8 @@
    "bytes": 25589,
    "form": "",
    "wonder": "lf:overhang",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_2p6": {
    "id": "r0_2p6",
@@ -692,7 +730,8 @@
    "bytes": 32253,
    "form": "",
    "wonder": "ug:jungle_grotto",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_2p8": {
    "id": "r0_2p8",
@@ -710,7 +749,8 @@
    "bytes": 20256,
    "form": "",
    "wonder": "jtemple",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m1p0": {
    "id": "r0_m1p0",
@@ -728,7 +768,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 53838
+   "bytes": 53838,
+   "age": "own"
   },
   "r0_m1p1": {
    "id": "r0_m1p1",
@@ -746,7 +787,8 @@
    "bytes": 21178,
    "form": "",
    "wonder": "ug:snow_grotto",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r0_m1p10": {
    "id": "r0_m1p10",
@@ -764,7 +806,8 @@
    ],
    "land": "swamp",
    "doors": [],
-   "bytes": 24233
+   "bytes": 24233,
+   "age": "own"
   },
   "r0_m1p11": {
    "id": "r0_m1p11",
@@ -782,7 +825,8 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 91722
+   "bytes": 91722,
+   "age": "later"
   },
   "r0_m1p12": {
    "id": "r0_m1p12",
@@ -800,7 +844,8 @@
    "bytes": 18936,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m1p2": {
    "id": "r0_m1p2",
@@ -818,7 +863,8 @@
    "bytes": 58018,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r0_m1p3": {
    "id": "r0_m1p3",
@@ -836,7 +882,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 66092
+   "bytes": 66092,
+   "age": "own"
   },
   "r0_m1p4": {
    "id": "r0_m1p4",
@@ -854,7 +901,8 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 23572
+   "bytes": 23572,
+   "age": "own"
   },
   "r0_m1p5": {
    "id": "r0_m1p5",
@@ -872,7 +920,8 @@
    "bytes": 34498,
    "form": "",
    "wonder": "lf:mountain",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_m1p6": {
    "id": "r0_m1p6",
@@ -890,7 +939,8 @@
    "bytes": 73053,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r0_m1p7": {
    "id": "r0_m1p7",
@@ -908,7 +958,8 @@
    "bytes": 29185,
    "form": "",
    "wonder": "lf:canyon",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m1p8": {
    "id": "r0_m1p8",
@@ -926,7 +977,8 @@
    "bytes": 31113,
    "form": "",
    "wonder": "pool:snow",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_m1p9": {
    "id": "r0_m1p9",
@@ -944,7 +996,8 @@
    "bytes": 41076,
    "form": "",
    "wonder": "mon:crypt",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r0_m2p0": {
    "id": "r0_m2p0",
@@ -962,7 +1015,8 @@
    "bytes": 20619,
    "form": "",
    "wonder": "pool:snow",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_m2p1": {
    "id": "r0_m2p1",
@@ -980,7 +1034,8 @@
    "bytes": 77613,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "later"
   },
   "r0_m2p10": {
    "id": "r0_m2p10",
@@ -998,7 +1053,8 @@
    "bytes": 38809,
    "form": "",
    "wonder": "lf:mountain",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m2p11": {
    "id": "r0_m2p11",
@@ -1016,7 +1072,8 @@
    "bytes": 26811,
    "form": "",
    "wonder": "ug:snow_shrine",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m2p12": {
    "id": "r0_m2p12",
@@ -1034,7 +1091,8 @@
    "bytes": 25209,
    "form": "",
    "wonder": "ruin:bones:tusker",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_m2p13": {
    "id": "r0_m2p13",
@@ -1052,7 +1110,8 @@
    "bytes": 18486,
    "form": "",
    "wonder": "mon:crypt",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_m2p14": {
    "id": "r0_m2p14",
@@ -1070,7 +1129,8 @@
    "bytes": 31974,
    "form": "",
    "wonder": "pool:snow",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m2p2": {
    "id": "r0_m2p2",
@@ -1088,7 +1148,8 @@
    "bytes": 29142,
    "form": "",
    "wonder": "lf:mountain",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_m2p3": {
    "id": "r0_m2p3",
@@ -1106,7 +1167,8 @@
    "bytes": 17168,
    "form": "",
    "wonder": "ug:snow_shrine",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r0_m2p4": {
    "id": "r0_m2p4",
@@ -1124,7 +1186,8 @@
    "bytes": 26662,
    "form": "",
    "wonder": "ruin:bones:tusker",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m2p5": {
    "id": "r0_m2p5",
@@ -1142,7 +1205,8 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 86238
+   "bytes": 86238,
+   "age": "later"
   },
   "r0_m2p6": {
    "id": "r0_m2p6",
@@ -1160,7 +1224,8 @@
    "bytes": 36734,
    "form": "",
    "wonder": "mon:crypt",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r0_m2p7": {
    "id": "r0_m2p7",
@@ -1178,7 +1243,8 @@
    "bytes": 38039,
    "form": "",
    "wonder": "ug:snow_grotto",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m2p8": {
    "id": "r0_m2p8",
@@ -1196,7 +1262,8 @@
    "bytes": 24582,
    "form": "",
    "wonder": "pool:snow",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r0_m2p9": {
    "id": "r0_m2p9",
@@ -1214,7 +1281,8 @@
    "bytes": 18577,
    "form": "",
    "wonder": "lf:bluffs",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_0p0": {
    "id": "r1_0p0",
@@ -1232,7 +1300,8 @@
    "bytes": 18484,
    "form": "",
    "wonder": "mon:niche",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_0p1": {
    "id": "r1_0p1",
@@ -1250,7 +1319,8 @@
    "bytes": 29783,
    "form": "",
    "wonder": "ruin:tower",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_0p10": {
    "id": "r1_0p10",
@@ -1268,7 +1338,8 @@
    "bytes": 28970,
    "form": "",
    "wonder": "ug:forest_mine",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_0p11": {
    "id": "r1_0p11",
@@ -1286,7 +1357,8 @@
    "bytes": 28802,
    "form": "",
    "wonder": "mon:tomb",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_0p12": {
    "id": "r1_0p12",
@@ -1304,7 +1376,8 @@
    "bytes": 61562,
    "form": "canyon",
    "wonder": "form:canyon",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r1_0p13": {
    "id": "r1_0p13",
@@ -1322,7 +1395,8 @@
    "bytes": 29797,
    "form": "",
    "wonder": "ruin:bones:stag",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_0p2": {
    "id": "r1_0p2",
@@ -1340,7 +1414,8 @@
    "bytes": 75079,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r1_0p3": {
    "id": "r1_0p3",
@@ -1358,7 +1433,8 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 20919
+   "age": "own",
+   "bytes": 20713
   },
   "r1_0p4": {
    "id": "r1_0p4",
@@ -1376,7 +1452,8 @@
    "bytes": 43889,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r1_0p5": {
    "id": "r1_0p5",
@@ -1394,7 +1471,8 @@
    "bytes": 19603,
    "form": "",
    "wonder": "lf:bluffs",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_0p6": {
    "id": "r1_0p6",
@@ -1412,7 +1490,8 @@
    "bytes": 44056,
    "form": "",
    "wonder": "giant",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r1_0p7": {
    "id": "r1_0p7",
@@ -1430,7 +1509,8 @@
    "bytes": 23127,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r1_0p8": {
    "id": "r1_0p8",
@@ -1448,7 +1528,8 @@
    "bytes": 21566,
    "form": "",
    "wonder": "lf:terraces",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r1_0p9": {
    "id": "r1_0p9",
@@ -1466,7 +1547,8 @@
    "bytes": 23661,
    "form": "",
    "wonder": "lf:ropebridge",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r1_1p0": {
    "id": "r1_1p0",
@@ -1484,7 +1566,8 @@
    "bytes": 23721,
    "form": "",
    "wonder": "lf:canyon",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_1p1": {
    "id": "r1_1p1",
@@ -1502,7 +1585,8 @@
    "bytes": 77861,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r1_1p10": {
    "id": "r1_1p10",
@@ -1520,7 +1604,8 @@
    "bytes": 25043,
    "form": "",
    "wonder": "lf:hoodoos",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_1p2": {
    "id": "r1_1p2",
@@ -1538,7 +1623,8 @@
    "bytes": 28205,
    "form": "",
    "wonder": "mon:tomb",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_1p3": {
    "id": "r1_1p3",
@@ -1556,7 +1642,8 @@
    "bytes": 17039,
    "form": "",
    "wonder": "ug:desert_temple",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_1p4": {
    "id": "r1_1p4",
@@ -1574,7 +1661,8 @@
    "bytes": 13680,
    "form": "",
    "wonder": "ug:forest_mine",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_1p5": {
    "id": "r1_1p5",
@@ -1592,7 +1680,8 @@
    "bytes": 59828,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "later"
   },
   "r1_1p6": {
    "id": "r1_1p6",
@@ -1610,7 +1699,8 @@
    "bytes": 19142,
    "form": "",
    "wonder": "oasis",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_1p7": {
    "id": "r1_1p7",
@@ -1628,7 +1718,8 @@
    "bytes": 78728,
    "form": "long",
    "wonder": "form:long",
-   "screens": 36
+   "screens": 36,
+   "age": "own"
   },
   "r1_1p8": {
    "id": "r1_1p8",
@@ -1646,7 +1737,8 @@
    "bytes": 17109,
    "form": "",
    "wonder": "giant",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r1_1p9": {
    "id": "r1_1p9",
@@ -1664,7 +1756,8 @@
    "bytes": 28602,
    "form": "",
    "wonder": "ruin:tower",
-   "screens": 6
+   "screens": 6,
+   "age": "later"
   },
   "r1_m1p0": {
    "id": "r1_m1p0",
@@ -1682,7 +1775,8 @@
    "bytes": 29156,
    "form": "",
    "wonder": "ruin:bones:stag",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_m1p1": {
    "id": "r1_m1p1",
@@ -1700,7 +1794,8 @@
    "bytes": 27641,
    "form": "",
    "wonder": "lf:lake",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r1_m1p10": {
    "id": "r1_m1p10",
@@ -1718,7 +1813,8 @@
    "bytes": 45736,
    "form": "canyon",
    "wonder": "form:canyon",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r1_m1p11": {
    "id": "r1_m1p11",
@@ -1736,7 +1832,8 @@
    "bytes": 28926,
    "form": "",
    "wonder": "giant",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_m1p12": {
    "id": "r1_m1p12",
@@ -1754,7 +1851,8 @@
    "bytes": 46087,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "later"
   },
   "r1_m1p2": {
    "id": "r1_m1p2",
@@ -1772,7 +1870,8 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 27789
+   "bytes": 27789,
+   "age": "own"
   },
   "r1_m1p3": {
    "id": "r1_m1p3",
@@ -1790,7 +1889,8 @@
    "bytes": 33171,
    "form": "",
    "wonder": "ug:forest_mine",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "r1_m1p4": {
    "id": "r1_m1p4",
@@ -1808,7 +1908,8 @@
    "bytes": 70025,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "later"
   },
   "r1_m1p5": {
    "id": "r1_m1p5",
@@ -1826,7 +1927,8 @@
    "bytes": 24203,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r1_m1p6": {
    "id": "r1_m1p6",
@@ -1844,7 +1946,8 @@
    "bytes": 25334,
    "form": "",
    "wonder": "ruin:tower",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r1_m1p7": {
    "id": "r1_m1p7",
@@ -1862,7 +1965,8 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 31527
+   "bytes": 31527,
+   "age": "own"
   },
   "r1_m1p9": {
    "id": "r1_m1p9",
@@ -1880,7 +1984,8 @@
    "bytes": 22932,
    "form": "",
    "wonder": "ug:forest_grotto",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r2_0p0": {
    "id": "r2_0p0",
@@ -1898,7 +2003,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 43563
+   "bytes": 43563,
+   "age": "later"
   },
   "r2_0p10": {
    "id": "r2_0p10",
@@ -1916,7 +2022,8 @@
    "bytes": 15344,
    "form": "",
    "wonder": "lf:terraces",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r2_0p11": {
    "id": "r2_0p11",
@@ -1934,7 +2041,8 @@
    "bytes": 44482,
    "form": "canyon",
    "wonder": "form:canyon",
-   "screens": 5
+   "screens": 5,
+   "age": "later"
   },
   "r2_0p12": {
    "id": "r2_0p12",
@@ -1952,7 +2060,8 @@
    "bytes": 77183,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r2_0p13": {
    "id": "r2_0p13",
@@ -1970,7 +2079,8 @@
    "bytes": 37116,
    "form": "",
    "wonder": "ug:forest_mine",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r2_0p14": {
    "id": "r2_0p14",
@@ -1988,7 +2098,8 @@
    "bytes": 52650,
    "form": "shards",
    "wonder": "form:shards",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "r2_0p15": {
    "id": "r2_0p15",
@@ -2002,11 +2113,12 @@
    "place": "r2_0p15",
    "size": [
     1872,
-    933
+    994
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 31771
+   "age": "own",
+   "bytes": 32422
   },
   "r2_0p2": {
    "id": "r2_0p2",
@@ -2024,7 +2136,8 @@
    "bytes": 20881,
    "form": "",
    "wonder": "lf:lake",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "r2_0p3": {
    "id": "r2_0p3",
@@ -2042,7 +2155,8 @@
    "bytes": 25865,
    "form": "",
    "wonder": "ruin:arch",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "r2_0p4": {
    "id": "r2_0p4",
@@ -2060,7 +2174,8 @@
    "bytes": 34034,
    "form": "",
    "wonder": "mon:shrine",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r2_0p5": {
    "id": "r2_0p5",
@@ -2078,7 +2193,8 @@
    "bytes": 18154,
    "form": "",
    "wonder": "giant",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "r2_0p6": {
    "id": "r2_0p6",
@@ -2096,7 +2212,8 @@
    "bytes": 37389,
    "form": "",
    "wonder": "ruin:tower",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r2_0p7": {
    "id": "r2_0p7",
@@ -2114,7 +2231,8 @@
    "bytes": 33488,
    "form": "",
    "wonder": "lf:ropebridge",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r2_0p8": {
    "id": "r2_0p8",
@@ -2132,7 +2250,8 @@
    "bytes": 41103,
    "form": "",
    "wonder": "ug:forest_grotto",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "r2_0p9": {
    "id": "r2_0p9",
@@ -2150,7 +2269,8 @@
    "bytes": 27517,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "rm1_0p0": {
    "id": "rm1_0p0",
@@ -2168,7 +2288,8 @@
    "bytes": 39087,
    "form": "",
    "wonder": "lf:lake",
-   "screens": 6
+   "screens": 6,
+   "age": "later"
   },
   "rm1_0p1": {
    "id": "rm1_0p1",
@@ -2186,7 +2307,8 @@
    "bytes": 79983,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "rm1_0p10": {
    "id": "rm1_0p10",
@@ -2204,7 +2326,8 @@
    "bytes": 25816,
    "form": "",
    "wonder": "ruin:tower",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_0p11": {
    "id": "rm1_0p11",
@@ -2222,7 +2345,8 @@
    "bytes": 23311,
    "form": "",
    "wonder": "ruin:bones:stag",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_0p12": {
    "id": "rm1_0p12",
@@ -2240,7 +2364,8 @@
    "bytes": 18782,
    "form": "",
    "wonder": "ug:forest_mine",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "rm1_0p13": {
    "id": "rm1_0p13",
@@ -2258,7 +2383,8 @@
    "bytes": 28172,
    "form": "",
    "wonder": "",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_0p14": {
    "id": "rm1_0p14",
@@ -2276,7 +2402,8 @@
    "bytes": 16017,
    "form": "",
    "wonder": "mon:niche",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_0p15": {
    "id": "rm1_0p15",
@@ -2294,7 +2421,8 @@
    "bytes": 20224,
    "form": "",
    "wonder": "lf:mudflat",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_0p2": {
    "id": "rm1_0p2",
@@ -2312,7 +2440,8 @@
    "bytes": 28612,
    "form": "",
    "wonder": "cv:chasm",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_0p3": {
    "id": "rm1_0p3",
@@ -2330,7 +2459,8 @@
    "bytes": 38895,
    "form": "",
    "wonder": "ruin:arch",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "rm1_0p4": {
    "id": "rm1_0p4",
@@ -2348,7 +2478,8 @@
    "bytes": 22160,
    "form": "",
    "wonder": "ruin:bones:tusker",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_0p5": {
    "id": "rm1_0p5",
@@ -2366,7 +2497,8 @@
    "bytes": 50221,
    "form": "",
    "wonder": "lf:waterfall",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "rm1_0p6": {
    "id": "rm1_0p6",
@@ -2384,7 +2516,8 @@
    "bytes": 22116,
    "form": "",
    "wonder": "ruin:shrine",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_0p7": {
    "id": "rm1_0p7",
@@ -2402,7 +2535,8 @@
    "bytes": 38620,
    "form": "",
    "wonder": "giant",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "rm1_0p8": {
    "id": "rm1_0p8",
@@ -2420,7 +2554,8 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 87097
+   "bytes": 87097,
+   "age": "later"
   },
   "rm1_0p9": {
    "id": "rm1_0p9",
@@ -2438,7 +2573,8 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 25303
+   "bytes": 25303,
+   "age": "own"
   },
   "rm1_1p0": {
    "id": "rm1_1p0",
@@ -2456,7 +2592,8 @@
    "bytes": 14486,
    "form": "",
    "wonder": "camp:knoll",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_1p1": {
    "id": "rm1_1p1",
@@ -2474,7 +2611,8 @@
    "bytes": 23025,
    "form": "",
    "wonder": "lf:hoodoos",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_1p10": {
    "id": "rm1_1p10",
@@ -2492,7 +2630,8 @@
    "bytes": 18818,
    "form": "",
    "wonder": "ruin:tower",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_1p11": {
    "id": "rm1_1p11",
@@ -2510,7 +2649,8 @@
    "bytes": 16991,
    "form": "",
    "wonder": "oasis",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_1p12": {
    "id": "rm1_1p12",
@@ -2528,7 +2668,8 @@
    "bytes": 19916,
    "form": "",
    "wonder": "lf:canyon",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_1p13": {
    "id": "rm1_1p13",
@@ -2546,7 +2687,8 @@
    "bytes": 72958,
    "form": "climb",
    "wonder": "form:climb",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "rm1_1p14": {
    "id": "rm1_1p14",
@@ -2564,7 +2706,8 @@
    "bytes": 24145,
    "form": "",
    "wonder": "ruin:bones:wyrm",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_1p2": {
    "id": "rm1_1p2",
@@ -2582,7 +2725,8 @@
    "bytes": 23747,
    "form": "",
    "wonder": "ruin:arch",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_1p3": {
    "id": "rm1_1p3",
@@ -2600,7 +2744,8 @@
    "bytes": 35491,
    "form": "",
    "wonder": "mon:sealed",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "rm1_1p4": {
    "id": "rm1_1p4",
@@ -2618,7 +2763,8 @@
    "bytes": 37500,
    "form": "",
    "wonder": "ug:desert_sanctum",
-   "screens": 4
+   "screens": 4,
+   "age": "later"
   },
   "rm1_1p5": {
    "id": "rm1_1p5",
@@ -2636,7 +2782,8 @@
    "bytes": 18306,
    "form": "",
    "wonder": "ug:desert_temple",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_1p6": {
    "id": "rm1_1p6",
@@ -2654,7 +2801,8 @@
    "bytes": 37371,
    "form": "",
    "wonder": "lf:mesa",
-   "screens": 6
+   "screens": 6,
+   "age": "own"
   },
   "rm1_1p7": {
    "id": "rm1_1p7",
@@ -2672,7 +2820,8 @@
    "bytes": 27555,
    "form": "",
    "wonder": "ruin:bones:gate",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_1p8": {
    "id": "rm1_1p8",
@@ -2690,7 +2839,8 @@
    "bytes": 22517,
    "form": "",
    "wonder": "lf:lake",
-   "screens": 3
+   "screens": 3,
+   "age": "later"
   },
   "rm1_1p9": {
    "id": "rm1_1p9",
@@ -2708,7 +2858,8 @@
    "bytes": 19657,
    "form": "",
    "wonder": "lf:ropebridge",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_m1p0": {
    "id": "rm1_m1p0",
@@ -2726,7 +2877,8 @@
    "bytes": 30504,
    "form": "",
    "wonder": "mon:crypt",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_m1p1": {
    "id": "rm1_m1p1",
@@ -2744,7 +2896,8 @@
    "bytes": 28961,
    "form": "",
    "wonder": "giant",
-   "screens": 4
+   "screens": 4,
+   "age": "own"
   },
   "rm1_m1p10": {
    "id": "rm1_m1p10",
@@ -2762,7 +2915,8 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 27478
+   "bytes": 27478,
+   "age": "own"
   },
   "rm1_m1p11": {
    "id": "rm1_m1p11",
@@ -2780,7 +2934,8 @@
    "bytes": 24238,
    "form": "",
    "wonder": "ruin:bones:stag",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_m1p3": {
    "id": "rm1_m1p3",
@@ -2798,7 +2953,8 @@
    "bytes": 39925,
    "form": "canyon",
    "wonder": "form:canyon",
-   "screens": 5
+   "screens": 5,
+   "age": "own"
   },
   "rm1_m1p4": {
    "id": "rm1_m1p4",
@@ -2816,7 +2972,8 @@
    "bytes": 24959,
    "form": "",
    "wonder": "ruin:bones:shellback",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_m1p8": {
    "id": "rm1_m1p8",
@@ -2834,7 +2991,8 @@
    "bytes": 26018,
    "form": "",
    "wonder": "mon:tomb",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "rm1_m1p9": {
    "id": "rm1_m1p9",
@@ -2852,7 +3010,8 @@
    "bytes": 22769,
    "form": "",
    "wonder": "ruin:bones:longneck",
-   "screens": 3
+   "screens": 3,
+   "age": "own"
   },
   "village.0": {
    "id": "village",
@@ -2867,7 +3026,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 40004
+   "bytes": 40004,
+   "age": "later"
   },
   "village.1": {
    "id": "village",
@@ -2882,7 +3042,8 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 36819
+   "bytes": 36819,
+   "age": "later"
   },
   "village.2": {
    "id": "village",
@@ -2897,7 +3058,8 @@
    ],
    "land": "swamp",
    "doors": [],
-   "bytes": 27707
+   "bytes": 27707,
+   "age": "later"
   }
  }
 }
