@@ -1,1 +1,1 @@
-{"build": "b54adc16ae8f", "commit": "be2103d9997bd19de089a52c69fd139c6e3d9578", "changes": ["Weapon style: clarity, what the owner likes in Neon Abyss 2"]}
+{"build": "ad590be1c553", "commit": "78e990b35751cdc8e3b22efdcfbb76af045d8085", "changes": ["Debug mode no longer freezes the endless world: the event list doesn't walk the whole width", "Endless places: a world's chart place takes the baked one of its own land, form and wonder (every world has an"]}
