@@ -1,1 +1,1 @@
-{"build": "9c6b629efc49", "commit": "684dc9181048718784d1f1ea5de7321b8fce8ce4", "changes": ["Floe snapper: no black lines inside the body; rule: one mob system for the animals too"]}
+{"build": "d29e2f17345c", "commit": "caa8e8f408dd1c996b7f2225fbe99e1f07282591", "changes": ["Bag slots: a slot that changes under the pointer shows its new hover look at once (worn gear taken off by doub", "Rule: existing saves do not matter until the first release", "Mob plan: ember shepherd and ash caller are monsters, they keep their bodies"]}
