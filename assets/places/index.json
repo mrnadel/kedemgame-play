@@ -717,6 +717,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Stonestep",
+   "form": "",
+   "wonder": "mon:shrine",
+   "screens": 6,
    "file": "r0_m1p0.bin",
    "place": "r0_m1p0",
    "size": [
@@ -725,10 +728,7 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 53675,
-   "form": "",
-   "wonder": "mon:shrine",
-   "screens": 6
+   "bytes": 53838
   },
   "r0_m1p1": {
    "id": "r0_m1p1",
@@ -771,6 +771,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Glacier of Echoes",
+   "form": "long",
+   "wonder": "form:long",
+   "screens": 40,
    "file": "r0_m1p11.bin",
    "place": "r0_m1p11",
    "size": [
@@ -779,10 +782,7 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 91064,
-   "form": "long",
-   "wonder": "form:long",
-   "screens": 40
+   "bytes": 91722
   },
   "r0_m1p12": {
    "id": "r0_m1p12",
@@ -825,6 +825,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Highstep",
+   "form": "",
+   "wonder": "ruin:bones:whale",
+   "screens": 7,
    "file": "r0_m1p3.bin",
    "place": "r0_m1p3",
    "size": [
@@ -833,16 +836,16 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 66402,
-   "form": "",
-   "wonder": "ruin:bones:whale",
-   "screens": 7
+   "bytes": 66092
   },
   "r0_m1p4": {
    "id": "r0_m1p4",
    "kind": "place",
    "variant": 0,
    "name": "Pinereach",
+   "form": "",
+   "wonder": "lf:bluffs",
+   "screens": 3,
    "file": "r0_m1p4.bin",
    "place": "r0_m1p4",
    "size": [
@@ -851,10 +854,7 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 24005,
-   "form": "",
-   "wonder": "lf:bluffs",
-   "screens": 3
+   "bytes": 23572
   },
   "r0_m1p5": {
    "id": "r0_m1p5",
@@ -1131,6 +1131,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Orlan's Peaks",
+   "form": "long",
+   "wonder": "form:long",
+   "screens": 39,
    "file": "r0_m2p5.bin",
    "place": "r0_m2p5",
    "size": [
@@ -1139,10 +1142,7 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 88987,
-   "form": "long",
-   "wonder": "form:long",
-   "screens": 39
+   "bytes": 86238
   },
   "r0_m2p6": {
    "id": "r0_m2p6",
@@ -1347,6 +1347,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Darkshade II",
+   "form": "",
+   "wonder": "ruin:bones:longneck",
+   "screens": 3,
    "file": "r1_0p3.bin",
    "place": "r1_0p3",
    "size": [
@@ -1355,10 +1358,7 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 20919,
-   "form": "",
-   "wonder": "ruin:bones:longneck",
-   "screens": 3
+   "bytes": 20919
   },
   "r1_0p4": {
    "id": "r1_0p4",
@@ -1761,6 +1761,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Highstep II",
+   "form": "",
+   "wonder": "mon:crypt",
+   "screens": 3,
    "file": "r1_m1p2.bin",
    "place": "r1_m1p2",
    "size": [
@@ -1769,10 +1772,7 @@
    ],
    "land": "snow",
    "doors": [],
-   "bytes": 28167,
-   "form": "",
-   "wonder": "mon:crypt",
-   "screens": 3
+   "bytes": 27789
   },
   "r1_m1p3": {
    "id": "r1_m1p3",
@@ -1851,6 +1851,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Eaglepeak",
+   "form": "",
+   "wonder": "ruin:bones:longneck",
+   "screens": 3,
    "file": "r1_m1p7.bin",
    "place": "r1_m1p7",
    "size": [
@@ -1859,10 +1862,7 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 32695,
-   "form": "",
-   "wonder": "ruin:bones:longneck",
-   "screens": 3
+   "bytes": 31527
   },
   "r1_m1p9": {
    "id": "r1_m1p9",
@@ -1887,6 +1887,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Larkfield",
+   "form": "",
+   "wonder": "ruin:bones:whale",
+   "screens": 6,
    "file": "r2_0p0.bin",
    "place": "r2_0p0",
    "size": [
@@ -1895,10 +1898,7 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 44088,
-   "form": "",
-   "wonder": "ruin:bones:whale",
-   "screens": 6
+   "bytes": 43563
   },
   "r2_0p10": {
    "id": "r2_0p10",
@@ -1995,6 +1995,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Longgrass",
+   "form": "",
+   "wonder": "camp:knoll",
+   "screens": 6,
    "file": "r2_0p15.bin",
    "place": "r2_0p15",
    "size": [
@@ -2003,10 +2006,7 @@
    ],
    "land": "autumn",
    "doors": [],
-   "bytes": 31771,
-   "form": "",
-   "wonder": "camp:knoll",
-   "screens": 6
+   "bytes": 31771
   },
   "r2_0p2": {
    "id": "r2_0p2",
@@ -2409,6 +2409,9 @@
    "kind": "place",
    "variant": 0,
    "name": "Glade of the Lost",
+   "form": "long",
+   "wonder": "form:long",
+   "screens": 41,
    "file": "rm1_0p8.bin",
    "place": "rm1_0p8",
    "size": [
@@ -2417,16 +2420,16 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 86124,
-   "form": "long",
-   "wonder": "form:long",
-   "screens": 41
+   "bytes": 87097
   },
   "rm1_0p9": {
    "id": "rm1_0p9",
    "kind": "place",
    "variant": 0,
    "name": "The Shattered Glade",
+   "form": "",
+   "wonder": "ug:forest_grotto",
+   "screens": 4,
    "file": "rm1_0p9.bin",
    "place": "rm1_0p9",
    "size": [
@@ -2435,10 +2438,7 @@
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 21821,
-   "form": "",
-   "wonder": "ug:forest_grotto",
-   "screens": 4
+   "bytes": 25303
   },
   "rm1_1p0": {
    "id": "rm1_1p0",
@@ -2751,18 +2751,18 @@
    "kind": "place",
    "variant": 0,
    "name": "Orchidcrown",
+   "form": "",
+   "wonder": "ug:forest_mine",
+   "screens": 3,
    "file": "rm1_m1p10.bin",
    "place": "rm1_m1p10",
    "size": [
     912,
-    918
+    913
    ],
    "land": "forest",
    "doors": [],
-   "bytes": 24984,
-   "form": "",
-   "wonder": "ug:forest_mine",
-   "screens": 3
+   "bytes": 27478
   },
   "rm1_m1p11": {
    "id": "rm1_m1p11",
