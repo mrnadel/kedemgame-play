@@ -1,0 +1,2430 @@
+{
+ "v": 1,
+ "places": {
+  "landmark.0": {
+   "id": "landmark",
+   "kind": "landmark",
+   "variant": 0,
+   "name": "A landmark",
+   "file": "landmark.0.bin",
+   "place": "p11",
+   "size": [
+    711,
+    906
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 18849
+  },
+  "p1": {
+   "id": "p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Saffronleaf",
+   "file": "p1.bin",
+   "place": "p1",
+   "size": [
+    1552,
+    1676
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 60385
+  },
+  "p10": {
+   "id": "p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hidden Thicket",
+   "file": "p10.bin",
+   "place": "p10",
+   "size": [
+    1552,
+    946
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 31416
+  },
+  "p11": {
+   "id": "p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Orchard of Small Hours",
+   "file": "p11.bin",
+   "place": "p11",
+   "size": [
+    912,
+    912
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 21501
+  },
+  "p12": {
+   "id": "p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Orchidfall",
+   "file": "p12.bin",
+   "place": "p12",
+   "size": [
+    912,
+    875
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 24330
+  },
+  "p13": {
+   "id": "p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Asha's Harvest",
+   "file": "p13.bin",
+   "place": "p13",
+   "size": [
+    1232,
+    994
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 36872
+  },
+  "p14": {
+   "id": "p14",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ravenholt",
+   "file": "p14.bin",
+   "place": "p14",
+   "size": [
+    1872,
+    1068
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 32524
+  },
+  "p2": {
+   "id": "p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Lonely Hollow",
+   "file": "p2.bin",
+   "place": "p2",
+   "size": [
+    1232,
+    939
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 29548
+  },
+  "p3": {
+   "id": "p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Harvest of Embers",
+   "file": "p3.bin",
+   "place": "p3",
+   "size": [
+    1552,
+    962
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 41482
+  },
+  "p4": {
+   "id": "p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Forgotten Orchard",
+   "file": "p4.bin",
+   "place": "p4",
+   "size": [
+    3200,
+    463
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 69958
+  },
+  "p5": {
+   "id": "p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Talldell",
+   "file": "p5.bin",
+   "place": "p5",
+   "size": [
+    1552,
+    1317
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 54365
+  },
+  "p6": {
+   "id": "p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ashmaw",
+   "file": "p6.bin",
+   "place": "p6",
+   "size": [
+    1872,
+    1055
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 39341
+  },
+  "p7": {
+   "id": "p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Sunkmoor",
+   "file": "p7.bin",
+   "place": "p7",
+   "size": [
+    1552,
+    932
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 35057
+  },
+  "p8": {
+   "id": "p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Drowned Dell",
+   "file": "p8.bin",
+   "place": "p8",
+   "size": [
+    1552,
+    1137
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 40484
+  },
+  "p9": {
+   "id": "p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Breathterrace",
+   "file": "p9.bin",
+   "place": "p9",
+   "size": [
+    1232,
+    1106
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 40229
+  },
+  "r0_1p0": {
+   "id": "r0_1p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Windrun",
+   "file": "r0_1p0.bin",
+   "place": "r0_1p0",
+   "size": [
+    1872,
+    914
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 25434
+  },
+  "r0_1p1": {
+   "id": "r0_1p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Smokefall",
+   "file": "r0_1p1.bin",
+   "place": "r0_1p1",
+   "size": [
+    912,
+    1016
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 21207
+  },
+  "r0_1p10": {
+   "id": "r0_1p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Toadless",
+   "file": "r0_1p10.bin",
+   "place": "r0_1p10",
+   "size": [
+    1552,
+    1159
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 43452
+  },
+  "r0_1p11": {
+   "id": "r0_1p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ashen Dunes",
+   "file": "r0_1p11.bin",
+   "place": "r0_1p11",
+   "size": [
+    1552,
+    1688
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 63219
+  },
+  "r0_1p2": {
+   "id": "r0_1p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Sunflat",
+   "file": "r0_1p2.bin",
+   "place": "r0_1p2",
+   "size": [
+    912,
+    901
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 13342
+  },
+  "r0_1p3": {
+   "id": "r0_1p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Whitereach",
+   "file": "r0_1p3.bin",
+   "place": "r0_1p3",
+   "size": [
+    912,
+    1118
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 33752
+  },
+  "r0_1p4": {
+   "id": "r0_1p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Weeping Barrens",
+   "file": "r0_1p4.bin",
+   "place": "r0_1p4",
+   "size": [
+    912,
+    891
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 20320
+  },
+  "r0_1p5": {
+   "id": "r0_1p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Widedown",
+   "file": "r0_1p5.bin",
+   "place": "r0_1p5",
+   "size": [
+    1232,
+    893
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 20129
+  },
+  "r0_1p6": {
+   "id": "r0_1p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hornflat",
+   "file": "r0_1p6.bin",
+   "place": "r0_1p6",
+   "size": [
+    912,
+    885
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 22280
+  },
+  "r0_1p7": {
+   "id": "r0_1p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Expanse of Lanterns",
+   "file": "r0_1p7.bin",
+   "place": "r0_1p7",
+   "size": [
+    1552,
+    1137
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 45772
+  },
+  "r0_1p8": {
+   "id": "r0_1p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hornplain",
+   "file": "r0_1p8.bin",
+   "place": "r0_1p8",
+   "size": [
+    912,
+    902
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 19722
+  },
+  "r0_1p9": {
+   "id": "r0_1p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Softsweep",
+   "file": "r0_1p9.bin",
+   "place": "r0_1p9",
+   "size": [
+    912,
+    891
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 23556
+  },
+  "r0_2p0": {
+   "id": "r0_2p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Softsweep II",
+   "file": "r0_2p0.bin",
+   "place": "r0_2p0",
+   "size": [
+    912,
+    937
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 37619
+  },
+  "r0_2p1": {
+   "id": "r0_2p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Silent Copse",
+   "file": "r0_2p1.bin",
+   "place": "r0_2p1",
+   "size": [
+    3200,
+    463
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 69317
+  },
+  "r0_2p10": {
+   "id": "r0_2p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Greywood",
+   "file": "r0_2p10.bin",
+   "place": "r0_2p10",
+   "size": [
+    912,
+    915
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 21690
+  },
+  "r0_2p11": {
+   "id": "r0_2p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Silent Grove",
+   "file": "r0_2p11.bin",
+   "place": "r0_2p11",
+   "size": [
+    1232,
+    925
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 42462
+  },
+  "r0_2p12": {
+   "id": "r0_2p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Shellshore",
+   "file": "r0_2p12.bin",
+   "place": "r0_2p12",
+   "size": [
+    912,
+    920
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 20199
+  },
+  "r0_2p13": {
+   "id": "r0_2p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Saltbank",
+   "file": "r0_2p13.bin",
+   "place": "r0_2p13",
+   "size": [
+    1232,
+    971
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 25382
+  },
+  "r0_2p2": {
+   "id": "r0_2p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Bleak Thicket",
+   "file": "r0_2p2.bin",
+   "place": "r0_2p2",
+   "size": [
+    912,
+    1016
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 23111
+  },
+  "r0_2p4": {
+   "id": "r0_2p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Rainmaze",
+   "file": "r0_2p4.bin",
+   "place": "r0_2p4",
+   "size": [
+    912,
+    917
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 17505
+  },
+  "r0_2p5": {
+   "id": "r0_2p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Crooked Wilds",
+   "file": "r0_2p5.bin",
+   "place": "r0_2p5",
+   "size": [
+    912,
+    927
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 25589
+  },
+  "r0_2p6": {
+   "id": "r0_2p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Lianamaw",
+   "file": "r0_2p6.bin",
+   "place": "r0_2p6",
+   "size": [
+    1232,
+    933
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 32253
+  },
+  "r0_2p8": {
+   "id": "r0_2p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Tidebank",
+   "file": "r0_2p8.bin",
+   "place": "r0_2p8",
+   "size": [
+    1232,
+    898
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 20256
+  },
+  "r0_m1p0": {
+   "id": "r0_m1p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Stonestep",
+   "file": "r0_m1p0.bin",
+   "place": "r0_m1p0",
+   "size": [
+    1872,
+    1082
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 53675
+  },
+  "r0_m1p1": {
+   "id": "r0_m1p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Warmterrace",
+   "file": "r0_m1p1.bin",
+   "place": "r0_m1p1",
+   "size": [
+    912,
+    958
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 21178
+  },
+  "r0_m1p10": {
+   "id": "r0_m1p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Nell's Bayou",
+   "file": "r0_m1p10.bin",
+   "place": "r0_m1p10",
+   "size": [
+    1232,
+    927
+   ],
+   "land": "swamp",
+   "doors": [
+    [
+     715,
+     427
+    ],
+    [
+     838,
+     427
+    ],
+    [
+     906,
+     427
+    ],
+    [
+     963,
+     427
+    ],
+    [
+     783,
+     315
+    ],
+    [
+     715,
+     315
+    ]
+   ],
+   "bytes": 40591
+  },
+  "r0_m1p11": {
+   "id": "r0_m1p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Glacier of Echoes",
+   "file": "r0_m1p11.bin",
+   "place": "r0_m1p11",
+   "size": [
+    3200,
+    463
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 91064
+  },
+  "r0_m1p12": {
+   "id": "r0_m1p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Darkstand",
+   "file": "r0_m1p12.bin",
+   "place": "r0_m1p12",
+   "size": [
+    1232,
+    952
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 18936
+  },
+  "r0_m1p2": {
+   "id": "r0_m1p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Parrotfall",
+   "file": "r0_m1p2.bin",
+   "place": "r0_m1p2",
+   "size": [
+    1552,
+    1321
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 58018
+  },
+  "r0_m1p3": {
+   "id": "r0_m1p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Highstep",
+   "file": "r0_m1p3.bin",
+   "place": "r0_m1p3",
+   "size": [
+    2192,
+    1080
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 66402
+  },
+  "r0_m1p4": {
+   "id": "r0_m1p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Pinereach",
+   "file": "r0_m1p4.bin",
+   "place": "r0_m1p4",
+   "size": [
+    912,
+    989
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 24005
+  },
+  "r0_m1p5": {
+   "id": "r0_m1p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Woolcairn",
+   "file": "r0_m1p5.bin",
+   "place": "r0_m1p5",
+   "size": [
+    1232,
+    1089
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 34498
+  },
+  "r0_m1p6": {
+   "id": "r0_m1p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Twisted Glen",
+   "file": "r0_m1p6.bin",
+   "place": "r0_m1p6",
+   "size": [
+    1552,
+    1682
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 73053
+  },
+  "r0_m1p7": {
+   "id": "r0_m1p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Charmaw",
+   "file": "r0_m1p7.bin",
+   "place": "r0_m1p7",
+   "size": [
+    1232,
+    1065
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 29185
+  },
+  "r0_m1p8": {
+   "id": "r0_m1p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Skysaddle",
+   "file": "r0_m1p8.bin",
+   "place": "r0_m1p8",
+   "size": [
+    912,
+    1034
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 31113
+  },
+  "r0_m1p9": {
+   "id": "r0_m1p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Skycrag",
+   "file": "r0_m1p9.bin",
+   "place": "r0_m1p9",
+   "size": [
+    912,
+    960
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 41076
+  },
+  "r0_m2p0": {
+   "id": "r0_m2p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Bonesteppe",
+   "file": "r0_m2p0.bin",
+   "place": "r0_m2p0",
+   "size": [
+    912,
+    944
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 20619
+  },
+  "r0_m2p1": {
+   "id": "r0_m2p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Varo's Glacier",
+   "file": "r0_m2p1.bin",
+   "place": "r0_m2p1",
+   "size": [
+    1552,
+    1684
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 77613
+  },
+  "r0_m2p10": {
+   "id": "r0_m2p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Cloudbasin",
+   "file": "r0_m2p10.bin",
+   "place": "r0_m2p10",
+   "size": [
+    1232,
+    1021
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 38809
+  },
+  "r0_m2p11": {
+   "id": "r0_m2p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Coldstand",
+   "file": "r0_m2p11.bin",
+   "place": "r0_m2p11",
+   "size": [
+    1232,
+    1044
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 26811
+  },
+  "r0_m2p12": {
+   "id": "r0_m2p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Milkpools",
+   "file": "r0_m2p12.bin",
+   "place": "r0_m2p12",
+   "size": [
+    912,
+    908
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 25209
+  },
+  "r0_m2p13": {
+   "id": "r0_m2p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Needleshade",
+   "file": "r0_m2p13.bin",
+   "place": "r0_m2p13",
+   "size": [
+    912,
+    942
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 18486
+  },
+  "r0_m2p14": {
+   "id": "r0_m2p14",
+   "kind": "place",
+   "variant": 0,
+   "name": "Steambath",
+   "file": "r0_m2p14.bin",
+   "place": "r0_m2p14",
+   "size": [
+    1232,
+    938
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 31974
+  },
+  "r0_m2p2": {
+   "id": "r0_m2p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Pinestand",
+   "file": "r0_m2p2.bin",
+   "place": "r0_m2p2",
+   "size": [
+    1232,
+    1102
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 29142
+  },
+  "r0_m2p3": {
+   "id": "r0_m2p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ravenshade II",
+   "file": "r0_m2p3.bin",
+   "place": "r0_m2p3",
+   "size": [
+    912,
+    883
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 17168
+  },
+  "r0_m2p4": {
+   "id": "r0_m2p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Wolfholt",
+   "file": "r0_m2p4.bin",
+   "place": "r0_m2p4",
+   "size": [
+    1232,
+    954
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 26662
+  },
+  "r0_m2p5": {
+   "id": "r0_m2p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Orlan's Peaks",
+   "file": "r0_m2p5.bin",
+   "place": "r0_m2p5",
+   "size": [
+    3200,
+    463
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 88987
+  },
+  "r0_m2p6": {
+   "id": "r0_m2p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Milkterrace",
+   "file": "r0_m2p6.bin",
+   "place": "r0_m2p6",
+   "size": [
+    1232,
+    1040
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 36734
+  },
+  "r0_m2p7": {
+   "id": "r0_m2p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Goatledge",
+   "file": "r0_m2p7.bin",
+   "place": "r0_m2p7",
+   "size": [
+    1232,
+    1055
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 38039
+  },
+  "r0_m2p8": {
+   "id": "r0_m2p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Palefield",
+   "file": "r0_m2p8.bin",
+   "place": "r0_m2p8",
+   "size": [
+    1232,
+    1020
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 24582
+  },
+  "r0_m2p9": {
+   "id": "r0_m2p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Cloudbath",
+   "file": "r0_m2p9.bin",
+   "place": "r0_m2p9",
+   "size": [
+    912,
+    954
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 18577
+  },
+  "r1_0p0": {
+   "id": "r1_0p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hidden Sump",
+   "file": "r1_0p0.bin",
+   "place": "r1_0p0",
+   "size": [
+    912,
+    856
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 18484
+  },
+  "r1_0p1": {
+   "id": "r1_0p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Pinestand II",
+   "file": "r1_0p1.bin",
+   "place": "r1_0p1",
+   "size": [
+    1232,
+    915
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 29783
+  },
+  "r1_0p10": {
+   "id": "r1_0p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Rookshade",
+   "file": "r1_0p10.bin",
+   "place": "r1_0p10",
+   "size": [
+    1232,
+    971
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 28970
+  },
+  "r1_0p11": {
+   "id": "r1_0p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Twisted Thicket",
+   "file": "r1_0p11.bin",
+   "place": "r1_0p11",
+   "size": [
+    1232,
+    926
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 28802
+  },
+  "r1_0p12": {
+   "id": "r1_0p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Bonescorch",
+   "file": "r1_0p12.bin",
+   "place": "r1_0p12",
+   "size": [
+    1552,
+    1405
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 61562
+  },
+  "r1_0p13": {
+   "id": "r1_0p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Darkwood",
+   "file": "r1_0p13.bin",
+   "place": "r1_0p13",
+   "size": [
+    1232,
+    932
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 29797
+  },
+  "r1_0p2": {
+   "id": "r1_0p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Thornrest",
+   "file": "r1_0p2.bin",
+   "place": "r1_0p2",
+   "size": [
+    1552,
+    2044
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 75079
+  },
+  "r1_0p3": {
+   "id": "r1_0p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Darkshade II",
+   "file": "r1_0p3.bin",
+   "place": "r1_0p3",
+   "size": [
+    912,
+    884
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 20919
+  },
+  "r1_0p4": {
+   "id": "r1_0p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Oakbough",
+   "file": "r1_0p4.bin",
+   "place": "r1_0p4",
+   "size": [
+    1552,
+    1137
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 43889
+  },
+  "r1_0p5": {
+   "id": "r1_0p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ravendeep",
+   "file": "r1_0p5.bin",
+   "place": "r1_0p5",
+   "size": [
+    912,
+    942
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 19603
+  },
+  "r1_0p6": {
+   "id": "r1_0p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hidden Grove",
+   "file": "r1_0p6.bin",
+   "place": "r1_0p6",
+   "size": [
+    1872,
+    1124
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 44056
+  },
+  "r1_0p7": {
+   "id": "r1_0p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Coldshade II",
+   "file": "r1_0p7.bin",
+   "place": "r1_0p7",
+   "size": [
+    1872,
+    889
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 23127
+  },
+  "r1_0p8": {
+   "id": "r1_0p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Softdown",
+   "file": "r1_0p8.bin",
+   "place": "r1_0p8",
+   "size": [
+    1232,
+    884
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 21566
+  },
+  "r1_0p9": {
+   "id": "r1_0p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Softrun",
+   "file": "r1_0p9.bin",
+   "place": "r1_0p9",
+   "size": [
+    912,
+    923
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 23661
+  },
+  "r1_1p0": {
+   "id": "r1_1p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Cinderwaste",
+   "file": "r1_1p0.bin",
+   "place": "r1_1p0",
+   "size": [
+    912,
+    1028
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 23721
+  },
+  "r1_1p1": {
+   "id": "r1_1p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Gilded Expanse",
+   "file": "r1_1p1.bin",
+   "place": "r1_1p1",
+   "size": [
+    1552,
+    2046
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 77861
+  },
+  "r1_1p10": {
+   "id": "r1_1p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Sunwater",
+   "file": "r1_1p10.bin",
+   "place": "r1_1p10",
+   "size": [
+    1232,
+    932
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 25043
+  },
+  "r1_1p2": {
+   "id": "r1_1p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Softmead",
+   "file": "r1_1p2.bin",
+   "place": "r1_1p2",
+   "size": [
+    1232,
+    940
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 28205
+  },
+  "r1_1p3": {
+   "id": "r1_1p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Liongrass II",
+   "file": "r1_1p3.bin",
+   "place": "r1_1p3",
+   "size": [
+    912,
+    932
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 17039
+  },
+  "r1_1p4": {
+   "id": "r1_1p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Softdown II",
+   "file": "r1_1p4.bin",
+   "place": "r1_1p4",
+   "size": [
+    912,
+    911
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 13680
+  },
+  "r1_1p5": {
+   "id": "r1_1p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Wren's Wilds",
+   "file": "r1_1p5.bin",
+   "place": "r1_1p5",
+   "size": [
+    1552,
+    1316
+   ],
+   "land": "jungle",
+   "doors": [],
+   "bytes": 59828
+  },
+  "r1_1p6": {
+   "id": "r1_1p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hornveld",
+   "file": "r1_1p6.bin",
+   "place": "r1_1p6",
+   "size": [
+    912,
+    879
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 19142
+  },
+  "r1_1p7": {
+   "id": "r1_1p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Wandering Sands",
+   "file": "r1_1p7.bin",
+   "place": "r1_1p7",
+   "size": [
+    3200,
+    463
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 78728
+  },
+  "r1_1p8": {
+   "id": "r1_1p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Widefield",
+   "file": "r1_1p8.bin",
+   "place": "r1_1p8",
+   "size": [
+    912,
+    883
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 17109
+  },
+  "r1_1p9": {
+   "id": "r1_1p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Goldgrass",
+   "file": "r1_1p9.bin",
+   "place": "r1_1p9",
+   "size": [
+    1872,
+    876
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 28602
+  },
+  "r1_m1p0": {
+   "id": "r1_m1p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Knifepillars",
+   "file": "r1_m1p0.bin",
+   "place": "r1_m1p0",
+   "size": [
+    912,
+    946
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 29156
+  },
+  "r1_m1p1": {
+   "id": "r1_m1p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Stonecrag",
+   "file": "r1_m1p1.bin",
+   "place": "r1_m1p1",
+   "size": [
+    912,
+    958
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 27641
+  },
+  "r1_m1p10": {
+   "id": "r1_m1p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Gilded Thicket",
+   "file": "r1_m1p10.bin",
+   "place": "r1_m1p10",
+   "size": [
+    1552,
+    1136
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 45736
+  },
+  "r1_m1p11": {
+   "id": "r1_m1p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Stonecrag II",
+   "file": "r1_m1p11.bin",
+   "place": "r1_m1p11",
+   "size": [
+    912,
+    1011
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 28926
+  },
+  "r1_m1p12": {
+   "id": "r1_m1p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Crooked Glade",
+   "file": "r1_m1p12.bin",
+   "place": "r1_m1p12",
+   "size": [
+    1552,
+    1143
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 46087
+  },
+  "r1_m1p2": {
+   "id": "r1_m1p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Highstep II",
+   "file": "r1_m1p2.bin",
+   "place": "r1_m1p2",
+   "size": [
+    912,
+    1006
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 28167
+  },
+  "r1_m1p3": {
+   "id": "r1_m1p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Needlepillars",
+   "file": "r1_m1p3.bin",
+   "place": "r1_m1p3",
+   "size": [
+    1232,
+    1052
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 33171
+  },
+  "r1_m1p4": {
+   "id": "r1_m1p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Wood of Embers",
+   "file": "r1_m1p4.bin",
+   "place": "r1_m1p4",
+   "size": [
+    1552,
+    1856
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 70025
+  },
+  "r1_m1p5": {
+   "id": "r1_m1p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ravenreach",
+   "file": "r1_m1p5.bin",
+   "place": "r1_m1p5",
+   "size": [
+    1232,
+    963
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 24203
+  },
+  "r1_m1p6": {
+   "id": "r1_m1p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Spirepillars",
+   "file": "r1_m1p6.bin",
+   "place": "r1_m1p6",
+   "size": [
+    912,
+    889
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 25334
+  },
+  "r1_m1p7": {
+   "id": "r1_m1p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Eaglepeak",
+   "file": "r1_m1p7.bin",
+   "place": "r1_m1p7",
+   "size": [
+    912,
+    990
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 32695
+  },
+  "r1_m1p9": {
+   "id": "r1_m1p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Knifewood",
+   "file": "r1_m1p9.bin",
+   "place": "r1_m1p9",
+   "size": [
+    912,
+    981
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 22932
+  },
+  "r2_0p0": {
+   "id": "r2_0p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Larkfield",
+   "file": "r2_0p0.bin",
+   "place": "r2_0p0",
+   "size": [
+    1872,
+    1138
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 44088
+  },
+  "r2_0p10": {
+   "id": "r2_0p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Longdown",
+   "file": "r2_0p10.bin",
+   "place": "r2_0p10",
+   "size": [
+    912,
+    917
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 15344
+  },
+  "r2_0p11": {
+   "id": "r2_0p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Elderbough",
+   "file": "r2_0p11.bin",
+   "place": "r2_0p11",
+   "size": [
+    1552,
+    1136
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 44482
+  },
+  "r2_0p12": {
+   "id": "r2_0p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Pale Hollow",
+   "file": "r2_0p12.bin",
+   "place": "r2_0p12",
+   "size": [
+    1552,
+    1856
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 77183
+  },
+  "r2_0p13": {
+   "id": "r2_0p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Copse of Small Hours",
+   "file": "r2_0p13.bin",
+   "place": "r2_0p13",
+   "size": [
+    1872,
+    1136
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 37116
+  },
+  "r2_0p14": {
+   "id": "r2_0p14",
+   "kind": "place",
+   "variant": 0,
+   "name": "Amberrow",
+   "file": "r2_0p14.bin",
+   "place": "r2_0p14",
+   "size": [
+    1552,
+    1316
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 52650
+  },
+  "r2_0p15": {
+   "id": "r2_0p15",
+   "kind": "place",
+   "variant": 0,
+   "name": "Longgrass",
+   "file": "r2_0p15.bin",
+   "place": "r2_0p15",
+   "size": [
+    1872,
+    933
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 31771
+  },
+  "r2_0p2": {
+   "id": "r2_0p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Darkstand II",
+   "file": "r2_0p2.bin",
+   "place": "r2_0p2",
+   "size": [
+    912,
+    878
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 20881
+  },
+  "r2_0p3": {
+   "id": "r2_0p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Windrun III",
+   "file": "r2_0p3.bin",
+   "place": "r2_0p3",
+   "size": [
+    1232,
+    906
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 25865
+  },
+  "r2_0p4": {
+   "id": "r2_0p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Longsweep",
+   "file": "r2_0p4.bin",
+   "place": "r2_0p4",
+   "size": [
+    1872,
+    1095
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 34034
+  },
+  "r2_0p5": {
+   "id": "r2_0p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Widerun",
+   "file": "r2_0p5.bin",
+   "place": "r2_0p5",
+   "size": [
+    912,
+    900
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 18154
+  },
+  "r2_0p6": {
+   "id": "r2_0p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Goldmead",
+   "file": "r2_0p6.bin",
+   "place": "r2_0p6",
+   "size": [
+    1872,
+    1084
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 37389
+  },
+  "r2_0p7": {
+   "id": "r2_0p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Widerun II",
+   "file": "r2_0p7.bin",
+   "place": "r2_0p7",
+   "size": [
+    1872,
+    1060
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 33488
+  },
+  "r2_0p8": {
+   "id": "r2_0p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Broken Thicket",
+   "file": "r2_0p8.bin",
+   "place": "r2_0p8",
+   "size": [
+    1872,
+    1087
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 41103
+  },
+  "r2_0p9": {
+   "id": "r2_0p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Widedown II",
+   "file": "r2_0p9.bin",
+   "place": "r2_0p9",
+   "size": [
+    1872,
+    931
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 27517
+  },
+  "rm1_0p0": {
+   "id": "rm1_0p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Darkshade",
+   "file": "rm1_0p0.bin",
+   "place": "rm1_0p0",
+   "size": [
+    1872,
+    996
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 39087
+  },
+  "rm1_0p1": {
+   "id": "rm1_0p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ashrest",
+   "file": "rm1_0p1.bin",
+   "place": "rm1_0p1",
+   "size": [
+    1552,
+    2036
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 79983
+  },
+  "rm1_0p10": {
+   "id": "rm1_0p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Darkreach",
+   "file": "rm1_0p10.bin",
+   "place": "rm1_0p10",
+   "size": [
+    1232,
+    870
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 25816
+  },
+  "rm1_0p11": {
+   "id": "rm1_0p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Coldshade",
+   "file": "rm1_0p11.bin",
+   "place": "rm1_0p11",
+   "size": [
+    1232,
+    893
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 23311
+  },
+  "rm1_0p12": {
+   "id": "rm1_0p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Wolfstand",
+   "file": "rm1_0p12.bin",
+   "place": "rm1_0p12",
+   "size": [
+    912,
+    879
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 18782
+  },
+  "rm1_0p13": {
+   "id": "rm1_0p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Wandering Bayou",
+   "file": "rm1_0p13.bin",
+   "place": "rm1_0p13",
+   "size": [
+    1232,
+    946
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 28172
+  },
+  "rm1_0p14": {
+   "id": "rm1_0p14",
+   "kind": "place",
+   "variant": 0,
+   "name": "Salttangle",
+   "file": "rm1_0p14.bin",
+   "place": "rm1_0p14",
+   "size": [
+    912,
+    855
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 16017
+  },
+  "rm1_0p15": {
+   "id": "rm1_0p15",
+   "kind": "place",
+   "variant": 0,
+   "name": "Siltfen",
+   "file": "rm1_0p15.bin",
+   "place": "rm1_0p15",
+   "size": [
+    912,
+    881
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 20224
+  },
+  "rm1_0p2": {
+   "id": "rm1_0p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Twisted Wetlands",
+   "file": "rm1_0p2.bin",
+   "place": "rm1_0p2",
+   "size": [
+    1232,
+    896
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 28612
+  },
+  "rm1_0p3": {
+   "id": "rm1_0p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Smokeglass",
+   "file": "rm1_0p3.bin",
+   "place": "rm1_0p3",
+   "size": [
+    1872,
+    1086
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 38895
+  },
+  "rm1_0p4": {
+   "id": "rm1_0p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Ravenshade",
+   "file": "rm1_0p4.bin",
+   "place": "rm1_0p4",
+   "size": [
+    912,
+    961
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 22160
+  },
+  "rm1_0p5": {
+   "id": "rm1_0p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Warmpools",
+   "file": "rm1_0p5.bin",
+   "place": "rm1_0p5",
+   "size": [
+    1872,
+    1124
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 50221
+  },
+  "rm1_0p6": {
+   "id": "rm1_0p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Silent Bog",
+   "file": "rm1_0p6.bin",
+   "place": "rm1_0p6",
+   "size": [
+    912,
+    861
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 22116
+  },
+  "rm1_0p7": {
+   "id": "rm1_0p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Needledeep",
+   "file": "rm1_0p7.bin",
+   "place": "rm1_0p7",
+   "size": [
+    1872,
+    1056
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 38620
+  },
+  "rm1_0p8": {
+   "id": "rm1_0p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Glade of the Lost",
+   "file": "rm1_0p8.bin",
+   "place": "rm1_0p8",
+   "size": [
+    3200,
+    463
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 86124
+  },
+  "rm1_0p9": {
+   "id": "rm1_0p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "The Shattered Glade",
+   "file": "rm1_0p9.bin",
+   "place": "rm1_0p9",
+   "size": [
+    1232,
+    932
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 21821
+  },
+  "rm1_1p0": {
+   "id": "rm1_1p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Liongrass",
+   "file": "rm1_1p0.bin",
+   "place": "rm1_1p0",
+   "size": [
+    912,
+    905
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 14486
+  },
+  "rm1_1p1": {
+   "id": "rm1_1p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Amberveld",
+   "file": "rm1_1p1.bin",
+   "place": "rm1_1p1",
+   "size": [
+    1232,
+    873
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 23025
+  },
+  "rm1_1p10": {
+   "id": "rm1_1p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Winddown",
+   "file": "rm1_1p10.bin",
+   "place": "rm1_1p10",
+   "size": [
+    912,
+    944
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 18818
+  },
+  "rm1_1p11": {
+   "id": "rm1_1p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Tawnyplain",
+   "file": "rm1_1p11.bin",
+   "place": "rm1_1p11",
+   "size": [
+    912,
+    859
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 16991
+  },
+  "rm1_1p12": {
+   "id": "rm1_1p12",
+   "kind": "place",
+   "variant": 0,
+   "name": "Splitbluff",
+   "file": "rm1_1p12.bin",
+   "place": "rm1_1p12",
+   "size": [
+    912,
+    917
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 19916
+  },
+  "rm1_1p13": {
+   "id": "rm1_1p13",
+   "kind": "place",
+   "variant": 0,
+   "name": "Hidden Expanse",
+   "file": "rm1_1p13.bin",
+   "place": "rm1_1p13",
+   "size": [
+    1552,
+    1867
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 72958
+  },
+  "rm1_1p14": {
+   "id": "rm1_1p14",
+   "kind": "place",
+   "variant": 0,
+   "name": "Glassward",
+   "file": "rm1_1p14.bin",
+   "place": "rm1_1p14",
+   "size": [
+    912,
+    898
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 24145
+  },
+  "rm1_1p2": {
+   "id": "rm1_1p2",
+   "kind": "place",
+   "variant": 0,
+   "name": "Dustreach",
+   "file": "rm1_1p2.bin",
+   "place": "rm1_1p2",
+   "size": [
+    1232,
+    878
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 23747
+  },
+  "rm1_1p3": {
+   "id": "rm1_1p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Glasscairn",
+   "file": "rm1_1p3.bin",
+   "place": "rm1_1p3",
+   "size": [
+    1872,
+    1087
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 35491
+  },
+  "rm1_1p4": {
+   "id": "rm1_1p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Cinderfield",
+   "file": "rm1_1p4.bin",
+   "place": "rm1_1p4",
+   "size": [
+    1232,
+    973
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 37500
+  },
+  "rm1_1p5": {
+   "id": "rm1_1p5",
+   "kind": "place",
+   "variant": 0,
+   "name": "Silent Flats",
+   "file": "rm1_1p5.bin",
+   "place": "rm1_1p5",
+   "size": [
+    912,
+    906
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 18306
+  },
+  "rm1_1p6": {
+   "id": "rm1_1p6",
+   "kind": "place",
+   "variant": 0,
+   "name": "Sunflat II",
+   "file": "rm1_1p6.bin",
+   "place": "rm1_1p6",
+   "size": [
+    1872,
+    934
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 37371
+  },
+  "rm1_1p7": {
+   "id": "rm1_1p7",
+   "kind": "place",
+   "variant": 0,
+   "name": "Amberplain",
+   "file": "rm1_1p7.bin",
+   "place": "rm1_1p7",
+   "size": [
+    1232,
+    882
+   ],
+   "land": "desert",
+   "doors": [],
+   "bytes": 27555
+  },
+  "rm1_1p8": {
+   "id": "rm1_1p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Windrun II",
+   "file": "rm1_1p8.bin",
+   "place": "rm1_1p8",
+   "size": [
+    912,
+    882
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 22517
+  },
+  "rm1_1p9": {
+   "id": "rm1_1p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Tawnywater",
+   "file": "rm1_1p9.bin",
+   "place": "rm1_1p9",
+   "size": [
+    1232,
+    967
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 19657
+  },
+  "rm1_m1p0": {
+   "id": "rm1_m1p0",
+   "kind": "place",
+   "variant": 0,
+   "name": "Colddeep",
+   "file": "rm1_m1p0.bin",
+   "place": "rm1_m1p0",
+   "size": [
+    1232,
+    1068
+   ],
+   "land": "snow",
+   "doors": [],
+   "bytes": 30504
+  },
+  "rm1_m1p1": {
+   "id": "rm1_m1p1",
+   "kind": "place",
+   "variant": 0,
+   "name": "Cloudsteps",
+   "file": "rm1_m1p1.bin",
+   "place": "rm1_m1p1",
+   "size": [
+    1232,
+    1013
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 28961
+  },
+  "rm1_m1p10": {
+   "id": "rm1_m1p10",
+   "kind": "place",
+   "variant": 0,
+   "name": "Orchidcrown",
+   "file": "rm1_m1p10.bin",
+   "place": "rm1_m1p10",
+   "size": [
+    912,
+    918
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 24984
+  },
+  "rm1_m1p11": {
+   "id": "rm1_m1p11",
+   "kind": "place",
+   "variant": 0,
+   "name": "Greygate",
+   "file": "rm1_m1p11.bin",
+   "place": "rm1_m1p11",
+   "size": [
+    912,
+    884
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 24238
+  },
+  "rm1_m1p3": {
+   "id": "rm1_m1p3",
+   "kind": "place",
+   "variant": 0,
+   "name": "Broken Bower",
+   "file": "rm1_m1p3.bin",
+   "place": "rm1_m1p3",
+   "size": [
+    1552,
+    1136
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 39925
+  },
+  "rm1_m1p4": {
+   "id": "rm1_m1p4",
+   "kind": "place",
+   "variant": 0,
+   "name": "Teva's Marsh",
+   "file": "rm1_m1p4.bin",
+   "place": "rm1_m1p4",
+   "size": [
+    912,
+    879
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 24959
+  },
+  "rm1_m1p8": {
+   "id": "rm1_m1p8",
+   "kind": "place",
+   "variant": 0,
+   "name": "Steambasin",
+   "file": "rm1_m1p8.bin",
+   "place": "rm1_m1p8",
+   "size": [
+    912,
+    948
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 26018
+  },
+  "rm1_m1p9": {
+   "id": "rm1_m1p9",
+   "kind": "place",
+   "variant": 0,
+   "name": "Pineshade",
+   "file": "rm1_m1p9.bin",
+   "place": "rm1_m1p9",
+   "size": [
+    912,
+    890
+   ],
+   "land": "forest",
+   "doors": [],
+   "bytes": 22769
+  },
+  "village.0": {
+   "id": "village",
+   "kind": "village",
+   "variant": 0,
+   "name": "A village",
+   "file": "village.0.bin",
+   "place": "p11",
+   "size": [
+    679,
+    900
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 40004
+  },
+  "village.1": {
+   "id": "village",
+   "kind": "village",
+   "variant": 1,
+   "name": "A village",
+   "file": "village.1.bin",
+   "place": "p13",
+   "size": [
+    754,
+    900
+   ],
+   "land": "autumn",
+   "doors": [],
+   "bytes": 36819
+  },
+  "village.2": {
+   "id": "village",
+   "kind": "village",
+   "variant": 2,
+   "name": "A village",
+   "file": "village.2.bin",
+   "place": "r0_1p10",
+   "size": [
+    597,
+    1135
+   ],
+   "land": "swamp",
+   "doors": [],
+   "bytes": 27707
+  }
+ }
+}
