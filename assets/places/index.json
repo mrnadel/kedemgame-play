@@ -753,43 +753,18 @@
    "kind": "place",
    "variant": 0,
    "name": "Nell's Bayou",
+   "form": "",
+   "wonder": "ruin:wall",
+   "screens": 4,
    "file": "r0_m1p10.bin",
    "place": "r0_m1p10",
    "size": [
     1232,
-    927
+    882
    ],
    "land": "swamp",
-   "doors": [
-    [
-     715,
-     427
-    ],
-    [
-     838,
-     427
-    ],
-    [
-     906,
-     427
-    ],
-    [
-     963,
-     427
-    ],
-    [
-     783,
-     315
-    ],
-    [
-     715,
-     315
-    ]
-   ],
-   "bytes": 40591,
-   "form": "",
-   "wonder": "ruin:wall",
-   "screens": 4
+   "doors": [],
+   "bytes": 24233
   },
   "r0_m1p11": {
    "id": "r0_m1p11",
