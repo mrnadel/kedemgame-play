@@ -3037,54 +3037,6 @@
    "wonder": "ruin:bones:longneck",
    "screens": 3,
    "age": "own"
-  },
-  "village.0": {
-   "id": "village",
-   "kind": "village",
-   "variant": 0,
-   "name": "A village",
-   "file": "village.0.bin",
-   "place": "p11",
-   "size": [
-    679,
-    900
-   ],
-   "land": "autumn",
-   "doors": [],
-   "bytes": 42582,
-   "age": "later"
-  },
-  "village.1": {
-   "id": "village",
-   "kind": "village",
-   "variant": 1,
-   "name": "A village",
-   "file": "village.1.bin",
-   "place": "p13",
-   "size": [
-    754,
-    900
-   ],
-   "land": "autumn",
-   "doors": [],
-   "bytes": 38957,
-   "age": "later"
-  },
-  "village.2": {
-   "id": "village",
-   "kind": "village",
-   "variant": 2,
-   "name": "A village",
-   "file": "village.2.bin",
-   "place": "r0_1p10",
-   "size": [
-    597,
-    1135
-   ],
-   "land": "swamp",
-   "doors": [],
-   "bytes": 29477,
-   "age": "later"
   }
  }
 }
