@@ -1,1 +1,1 @@
-{"build": "37727d80718b", "commit": "11801947d41252ca061bdcd273d16b7887b657e1", "changes": ["Several quests stack as names under the followed one; a click follows another"]}
+{"build": "e562dc012a17", "commit": "41e8a01953e64120bdf361a50b1d9edbdbb2e40b", "changes": ["No flat box behind a roof or slab on an island out at sea; the items bench knows Items.skin", "Ravines, dens and buildings: one order for who asks whom about the ground", "Zoom is instant, and the camera moves back by itself for a huge boss", "Endless world: the things to do and see in the 14 lands"]}
