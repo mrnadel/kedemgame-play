@@ -1,1 +1,1 @@
-{"build": "5be9f4b65108", "commit": "c52c0d1daf06678706da1312a7a6743b37555623", "changes": ["A called boss stays awake far from its caller (the line was missing from READY 4); the Gantry's grab gives its"]}
+{"build": "0d2f0b0919c3", "commit": "87167135d8be27979cae7ddfe923c4b1835f646b", "changes": ["Land chests: each land has a chest of its own and a thing only it gives"]}
