@@ -1,0 +1,194 @@
+{
+ "what": "The recorded instruments of the music (assets/bank/*.bin), packed by tools/sound/bank.py. Every licence was read on its own page or licence file on 2026-12-25.",
+ "sources": [
+  {
+   "instrument": "piano",
+   "title": "VCSL: Upright Piano, Knight, sustains, two strengths",
+   "author": "Versilian Studios and contributors",
+   "link": "https://github.com/sgossner/VCSL",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "guitar",
+   "title": "Guitar (nylon, pp and mf, chromatic on every string)",
+   "author": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "link": "https://theremin.music.uiowa.edu/MIS.html",
+   "licence": "free: \"may be downloaded and used for any projects, without restrictions\""
+  },
+  {
+   "instrument": "kalimba",
+   "title": "VCSL: Kalimba, Tanzania",
+   "author": "Versilian Studios and contributors",
+   "link": "https://github.com/sgossner/VCSL",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "marimba",
+   "title": "VCSL: Marimba, medium and loud",
+   "author": "Versilian Studios and contributors",
+   "link": "https://github.com/sgossner/VCSL",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347412,
+   "title": "02_a5.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347412/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347413,
+   "title": "01-g5.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347413/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347414,
+   "title": "00_d5.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347414/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347415,
+   "title": "07_b6.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347415/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347416,
+   "title": "06_a6.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347416/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347417,
+   "title": "05_d6.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347417/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347418,
+   "title": "04_c6.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347418/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347420,
+   "title": "08_c7.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347420/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347421,
+   "title": "11_fs7.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347421/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347422,
+   "title": "10_e7.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347422/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 347423,
+   "title": "12_g7.flac",
+   "author": "rbnuser",
+   "link": "https://freesound.org/people/rbnuser/sounds/347423/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "musicbox",
+   "id": 732950,
+   "title": "Wind Up Music Box [F6 Note]",
+   "author": "moodyfingers",
+   "link": "https://freesound.org/people/moodyfingers/sounds/732950/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "bass",
+   "title": "VSCO 2 CE: Solo Contrabass, pizzicato",
+   "author": "Versilian Studios (Sam Gossner)",
+   "link": "https://github.com/sgossner/VSCO-2-CE",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "bowed",
+   "title": "VSCO 2 CE: Solo Contrabass, sustained",
+   "author": "Versilian Studios (Sam Gossner)",
+   "link": "https://github.com/sgossner/VSCO-2-CE",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "flute",
+   "title": "VSCO 2 CE: Flute, sustained with vibrato",
+   "author": "Versilian Studios (Sam Gossner)",
+   "link": "https://github.com/sgossner/VSCO-2-CE",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "pluck",
+   "title": "VCSL: Folk Harp",
+   "author": "Versilian Studios and contributors",
+   "link": "https://github.com/sgossner/VCSL",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "warm",
+   "title": "VSCO 2 CE: Cello Section and Viola Section, sustained, soft",
+   "author": "Versilian Studios (Sam Gossner)",
+   "link": "https://github.com/sgossner/VSCO-2-CE",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "choir",
+   "id": 763894,
+   "title": "CRWDSing_U Ooh Vowel Sung Near F 02_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+   "author": "ShangusBurger",
+   "link": "https://freesound.org/people/ShangusBurger/sounds/763894/",
+   "licence": "CC0 1.0",
+   "note": "a crowd holding one \"oo\" near F, no words; one pitch only, moved with the vowel kept"
+  },
+  {
+   "instrument": "glass",
+   "title": "VCSL: Vibraphone, bowed; Wine Glasses, slow",
+   "author": "Versilian Studios and contributors",
+   "link": "https://github.com/sgossner/VCSL",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "drum_s, drum_c",
+   "title": "VCSL: Frame Drum, damped (small and large)",
+   "author": "Versilian Studios and contributors",
+   "link": "https://github.com/sgossner/VCSL",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "drum_k, drum_f, drum_h",
+   "title": "VSCO 2 CE (VSCO 1 Percussion): large hand drum, by hand and with a soft mallet",
+   "author": "Versilian Studios (Sam Gossner)",
+   "link": "https://github.com/sgossner/VSCO-2-CE",
+   "licence": "CC0 1.0"
+  }
+ ]
+}
