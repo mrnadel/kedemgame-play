@@ -23,13 +23,6 @@
    "licence": "CC0 1.0"
   },
   {
-   "instrument": "marimba",
-   "title": "VCSL: Marimba, medium and loud",
-   "author": "Versilian Studios and contributors",
-   "link": "https://github.com/sgossner/VCSL",
-   "licence": "CC0 1.0"
-  },
-  {
    "instrument": "musicbox",
    "id": 347412,
    "title": "02_a5.flac",
@@ -161,22 +154,6 @@
    "licence": "CC0 1.0"
   },
   {
-   "instrument": "choir",
-   "id": 763894,
-   "title": "CRWDSing_U Ooh Vowel Sung Near F 02_ShaneVincent_GSC24_XY-AKG214-96k.wav",
-   "author": "ShangusBurger",
-   "link": "https://freesound.org/people/ShangusBurger/sounds/763894/",
-   "licence": "CC0 1.0",
-   "note": "a crowd holding one \"oo\" near F, no words; one pitch only, moved with the vowel kept"
-  },
-  {
-   "instrument": "glass",
-   "title": "VCSL: Vibraphone, bowed; Wine Glasses, slow",
-   "author": "Versilian Studios and contributors",
-   "link": "https://github.com/sgossner/VCSL",
-   "licence": "CC0 1.0"
-  },
-  {
    "instrument": "drum_s, drum_c",
    "title": "VCSL: Frame Drum, damped (small and large)",
    "author": "Versilian Studios and contributors",
@@ -189,6 +166,27 @@
    "author": "Versilian Studios (Sam Gossner)",
    "link": "https://github.com/sgossner/VSCO-2-CE",
    "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "choir",
+   "title": "VSCO 2 CE: Violin Section and Cello Section, sustained, soft",
+   "author": "Versilian Studios (Sam Gossner)",
+   "link": "https://github.com/sgossner/VSCO-2-CE",
+   "licence": "CC0 1.0"
+  },
+  {
+   "instrument": "glass",
+   "title": "Vibraphone, bowed, every half tone",
+   "author": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "link": "https://theremin.music.uiowa.edu/MIS.html",
+   "licence": "free: \"may be downloaded and used for any projects, without restrictions\""
+  },
+  {
+   "instrument": "marimba",
+   "title": "Marimba, yarn mallets, pp and mf, every half tone",
+   "author": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+   "link": "https://theremin.music.uiowa.edu/MIS.html",
+   "licence": "free: \"may be downloaded and used for any projects, without restrictions\""
   }
  ]
 }
