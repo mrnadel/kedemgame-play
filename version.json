@@ -1,1 +1,1 @@
-{"build": "aa7b10d829f2", "commit": "527f61760bba05df57a6a29eea8c5470cf8d3336", "changes": ["Co-op tests: the stand-in HitFeel knows the red blink", "Tab map: new ground inks itself in, torn edges, travel by a click on an awake waystone"]}
+{"build": "9a8b39dc4581", "commit": "8ab86efebaaadbf1b8e868c03f6e3c88ef0107bd", "changes": ["Merge main: cities are a row of the map's table of marks", "City walls with market and crafts yards, far cities on the map, bare bone bridge"]}
