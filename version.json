@@ -1,1 +1,1 @@
-{"build": "81b7513874ac", "commit": "7ba9eecbd240b8dc614b00844ab86c53b56605d6", "changes": ["Tools list regenerated", "Item tooltips: a design of our own, and one colour convention", "perfwave7 brains: report; the probe says it is not repeatable between runs", "perfwave7 brains: MobAI keeps the kinds' names until Bestiary.define adds one; a probe that times and records "]}
+{"build": "94369cec3962", "commit": "c86a72dd0962c30797425a90ba6474453dfc2d0e", "changes": ["Every distance on the map is in blocks"]}
