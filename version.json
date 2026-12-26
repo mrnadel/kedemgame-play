@@ -1,1 +1,1 @@
-{"build": "b74ee5ada31c", "commit": "1f795f6f36b1ee9631c6f7a2f70cb154e004e232", "changes": ["Dark rooms: roots and icicles go black too", "Dungeons have rooms without any light: a black doorway beside the lit way", "Things in a dungeon no longer stand in stone; the paper test finds them"]}
+{"build": "3ca5ebb65905", "commit": "0f9d4596c51b7485f1c465571c1a2f6a9a86674e", "changes": ["Sketchbook: plans in small steps, tents and canopies, a clearer page"]}
