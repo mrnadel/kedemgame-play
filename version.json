@@ -1,1 +1,1 @@
-{"build": "d635e3b9ce2c", "commit": "d2d84330179d666002a7c79cefe4ce99ecbf371a", "changes": ["Endless world: real bridges over the cave mouths, chests on the surface three times rarer, no pointed valleys"]}
+{"build": "a44642fbe0ae", "commit": "5a1664e3fe24bf0f66d2c49bcaf4c4fcaf756392", "changes": ["Everything that carries the hero is one Carrier row: no jitter, no rolling while riding", "Health bars follow what moves in every picture: no more jitter over ships, boats and carts"]}
