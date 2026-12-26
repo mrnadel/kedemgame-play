@@ -1,1 +1,1 @@
-{"build": "2fe67cb60d22", "commit": "67eede2e9cf04a997e684216bfefa311c7204008", "changes": ["Tools list regenerated", "UI gaps, round 6: a second tab no longer deletes worlds, menus and map stop clicks behind them; a weapon's fir"]}
+{"build": "643f6dec2ee6", "commit": "e7c886f12f64873fc0b3d9677488d57bf195c949", "changes": ["Crowds: with many bodies near, the far ones are painted and think less often (Crowd); creature pictures go to "]}
