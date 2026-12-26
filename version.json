@@ -1,1 +1,1 @@
-{"build": "643f6dec2ee6", "commit": "e7c886f12f64873fc0b3d9677488d57bf195c949", "changes": ["Crowds: with many bodies near, the far ones are painted and think less often (Crowd); creature pictures go to "]}
+{"build": "d16bc7d59f8e", "commit": "32e418674c095499ef8be8e981579a1f7f28f619", "changes": ["UI gaps, rounds 7 and 8: a full bag no longer destroys what the world hands over (itGive), heartstones work by"]}
