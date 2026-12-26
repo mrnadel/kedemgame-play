@@ -1,1 +1,1 @@
-{"build": "6f834c86ec13", "commit": "ed20d7680af7780e68e43788ac230ba1253d90ee", "changes": ["Tool list of the new drawing tool", "Ten more placed pieces drawn after their bag pictures: tool rack, big drum, wind chimes, chimney, painted jar,"]}
+{"build": "8b620f11a33d", "commit": "4379b923cfc34ef9ab1da9d03c95a2e0cadb6c37", "changes": ["Fishing: deep water is found without a hitch, one lake is one water", "aepeek off: readPixels under bodies waits for the GPU (fight20 +59 % ms a frame on a real GPU)"]}
