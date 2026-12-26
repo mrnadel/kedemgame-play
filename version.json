@@ -1,1 +1,1 @@
-{"build": "0a3f7f115cd0", "commit": "bb194f0e790092fd70bc5b580dae9b1c53624c37", "changes": ["A refresh loads faster: scripts in files the browser keeps compiled, the ground kept between loads, less made "]}
+{"build": "020629d08744", "commit": "b9513f19cecdaa07228bd75c363bd3c21aa24fee", "changes": ["Merge inner walls for each land and the fixed structures", "Buildings: each land its own inner walls, a hill is rock, taller sunken castle, mixed lights in great places, "]}
