@@ -1,1 +1,1 @@
-{"build": "40c7123ca105", "commit": "2526962ec305caf304f7aaa25c6256fd58660f81", "changes": ["Item tooltips: a card in the rarity's colour, shorter, and alive"]}
+{"build": "a2f0c09cdae0", "commit": "975dd80a8d0c87b0bd0fe25db94ea15200d29522", "changes": ["Item tooltips: no second picture of the thing under the pointer", "Fight measurements where mobs strike; perf notes; the second challenger's brief"]}
