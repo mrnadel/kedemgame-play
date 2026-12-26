@@ -1,1 +1,1 @@
-{"build": "a44642fbe0ae", "commit": "5a1664e3fe24bf0f66d2c49bcaf4c4fcaf756392", "changes": ["Everything that carries the hero is one Carrier row: no jitter, no rolling while riding", "Health bars follow what moves in every picture: no more jitter over ships, boats and carts"]}
+{"build": "ee2e59ec614e", "commit": "cd22fb32c04cf840c14784e0d883a5b65e7e1c60", "changes": ["Tin roofs: quiet sheets on steep slopes, the slope read along the whole edge, a third of the cost to draw", "Tin roofs are overlapping sheets seen from the side, with a lip, a ridge cap and a rafter"]}
