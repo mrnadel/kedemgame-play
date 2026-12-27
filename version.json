@@ -1,1 +1,1 @@
-{"build": "4a872cd62d0f", "commit": "0d7948bcc4f02a5af937dc5c9cf98803e83311d9", "changes": ["One error no longer ends the game; hold rewards are not exchanged by the age rule; co-op test looks at the her"]}
+{"build": "9e5d0f78c7b3", "commit": "9bedcc64e2ac89ff52f4045f3a9a3252173e8bf7", "changes": ["Plan: effects brought up to date", "Boss and big animal blows: the last plain ones have their own look, and every weak streak is fixed"]}
