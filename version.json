@@ -1,1 +1,1 @@
-{"build": "5dfb8689ec0f", "commit": "f8427fa79200d256f0f7b53968f7105a80f64027", "changes": ["Held weapons: the hero's picture grows to 176x176 so no weapon is cut in any pose"]}
+{"build": "da9c68dad400", "commit": "1ebc819bb2bb6c1682703ad9ec610f8e4ff44859", "changes": ["No silent E: any E press that gets no answer says so and is logged for reports (fb 20261227-204527 follow-up)", "Skyline table of the backdrops written anew", "Forest: a new table mountain and quicker brushes; vistaview times like a browser and lists which sights stand "]}
