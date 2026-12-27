@@ -1,1 +1,1 @@
-{"build": "0d50eb78d4fc", "commit": "fa95166549116499af22b44aa6bbdc15a6d869a9", "changes": ["Fog fades a back wall without washing it out: the air keeps the wall's own light and dark"]}
+{"build": "4a872cd62d0f", "commit": "0d7948bcc4f02a5af937dc5c9cf98803e83311d9", "changes": ["One error no longer ends the game; hold rewards are not exchanged by the age rule; co-op test looks at the her"]}
