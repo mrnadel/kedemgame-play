@@ -1,1 +1,1 @@
-{"build": "734d84ae5b11", "commit": "d6f4e10b34aa11df48fa8cddb5e92959248d5ccf", "changes": ["A hole dug beside a tree stays a hole when the land is loaded again", "The hero's arm recovers from a bad angle, which stopped the game at the glow of his hand (play bot)"]}
+{"build": "796fa2f2c33f", "commit": "406031bb989b3dccbf52ba72205bc9e9a0099c26", "changes": ["Bug log: fb 20261227-090936 entry after the villager lead it had split", "Feedback: a trees context source (mid-build, leaf and wood cells per tree near the hero); fb 20261227-090936 l"]}
