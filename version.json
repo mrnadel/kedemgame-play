@@ -1,1 +1,1 @@
-{"build": "63e0f63cbada", "commit": "bea01acdb2bb7eaea7e2b12d6305b5d46c55cf51", "changes": ["Main menu: no row of keys", "Perf notes: the parts of the glide's cost, and a loop that does not wait for the screen (no gain)", "Vault chest is found in a dungeon's hoard, never made"]}
+{"build": "734d84ae5b11", "commit": "d6f4e10b34aa11df48fa8cddb5e92959248d5ccf", "changes": ["A hole dug beside a tree stays a hole when the land is loaded again", "The hero's arm recovers from a bad angle, which stopped the game at the glow of his hand (play bot)"]}
