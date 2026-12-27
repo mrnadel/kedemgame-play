@@ -1,1 +1,1 @@
-{"build": "e9358a6011c1", "commit": "4156f7f4ec8f473e7510245990dfade14dd98126", "changes": ["A friend sits in the train's cab and carts for both players; the board of a clan's trader stands under open sk", "The middle of a clan's camp steps in two halves"]}
+{"build": "5ae1b56dcf7f", "commit": "f775d7577572cbd61a9399c6a5448146be24ed36", "changes": ["Perf note: moving costs less; tools list regenerated", "Perf: moving costs less (sky, light, glints, water look, ground wipe, HUD questions)"]}
