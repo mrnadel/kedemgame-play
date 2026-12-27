@@ -1,1 +1,1 @@
-{"build": "960fb9989211", "commit": "f9278b8db5f49ac6b4e6a258f63b83ce49c782c6", "changes": ["On Windows old ground is cleared by filling whole rows (20 mobs: 28 to 30 fps on High, 33 to 37 on Low)"]}
+{"build": "c2aea1ea98d2", "commit": "904540407da0516b0a12d40ab93f03c60275fb3d", "changes": ["Custom maps open again on the live page; rain moves with the camera", "Docs: params list count up to date", "Every 10th level: a firebird rises out of him and flies off"]}
