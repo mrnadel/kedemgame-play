@@ -1,1 +1,1 @@
-{"build": "31086d09a2bb", "commit": "4639246f21f2d6d8e25aba7e6f630cca1435b078", "changes": ["Tool index: regenerated", "Jumps no longer switch the graphics card's drawing off"]}
+{"build": "9cd664b97d9b", "commit": "968296ef898cc3c2a3d99890c4274ff9bcb739c1", "changes": ["perf.md: the long play on top of the evening's main", "Great Ram no longer flips its facing every frame when its way is blocked", "Tool list", "perf round: long NULLGPU=2 runs no longer fill the memory; water, weather, night and menus measured"]}
