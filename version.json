@@ -1,1 +1,1 @@
-{"build": "d27922477c82", "commit": "d9f5eb3e870c69d376b20c132b9fa9b9bdcc425a", "changes": ["Endless plan: C9 done", "New game: the loading picture stays until the world is whole, no black world with the bars on it"]}
+{"build": "a6f70b510847", "commit": "2ed68d0c86e9ca8fea1f1f5b9f72f332b5cb2af9", "changes": ["Creature recordings load after the start: 4.5 MB less before the game is up"]}
