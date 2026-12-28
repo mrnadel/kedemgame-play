@@ -1,1 +1,1 @@
-{"build": "df7c337a1aa9", "commit": "9e65e8fb57635c382bf50558a8c4b006e16fbe05", "changes": ["Memory levels off in long play: slope frames, vines, webs and kept trees are let go; long-play leak test"]}
+{"build": "f44b18ff532f", "commit": "989fe65e0d7ef2c4b1044a2da758aac48eb754d5", "changes": ["Jumps deep underground and far away come in slices, no frozen frame"]}
