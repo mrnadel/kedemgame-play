@@ -1,1 +1,1 @@
-{"build": "6a90577d6659", "commit": "e78694a633512482f7eaf3225d34e83b8f4b8744", "changes": ["Home defences: the shot is seen when it kills at once; bag pictures match the world", "wip beam"]}
+{"build": "ce70712b7cff", "commit": "4b229b2714b64ed9ead703207224ecd2276d8b51", "changes": ["Holding attack swings as fast as the weapon can: a held button cuts each recovery like a tap"]}
