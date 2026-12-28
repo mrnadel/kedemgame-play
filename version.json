@@ -1,1 +1,1 @@
-{"build": "4decc7e0e520", "commit": "13d23e29f44dbb4269384bf864a866159e634992", "changes": ["Ecosystem page: the Bosses line back within 15 words", "Whole game: less mob health and softer hits; twin blades land their stabs", "Bosses and elites rise out of the ground"]}
+{"build": "a8b568d3dae3", "commit": "53c34d8b0f0334b760f68256c8ef076dff321a93", "changes": ["Tool list, perf numbers of four runs", "Long steps on High (?hitick=30, still off): a layer with bodies cut out of it is not kept; stepmodes.js measur", "Shorten the Bosses row"]}
