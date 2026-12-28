@@ -1,1 +1,1 @@
-{"build": "13b3a58295a7", "commit": "3d5d723094f1dfb708b64ffc2a358856f6977f65", "changes": ["Tool list: made again after the merge", "Coins, loot and chest treasure are heard: real coins on the ground and into the purse, the burst out of a ches"]}
+{"build": "8065ed6d20d7", "commit": "febdccf242002fc0a3d704ce3491eded559d7a49", "changes": ["Lint: a run that was killed is a fail, not a pass; more memory", "An open chest or furnace always stands at one place on the screen", "Rain is fog on the backdrop: far land melts into soft layers behind the front"]}
