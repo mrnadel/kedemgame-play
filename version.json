@@ -1,1 +1,1 @@
-{"build": "ed3599c37fbd", "commit": "40214e790b96d31d1d649a42b67ed9adf68a974b", "changes": ["Lists made again", "Weapons are big in the hand and put away outside a fight, the arrow leaves from the bow; the health bar stands", "A struck fallen log section squashes, springs back and flashes pale"]}
+{"build": "378728b2f4fa", "commit": "5a41da1675ce4aa5af0d2a6ef8df8ead7d5c4b38", "changes": ["Ice edges no longer flash white every few seconds: its stars use a whole-number hash (fb 20261229-090659)", "Gear goes in the slot its name and picture say"]}
