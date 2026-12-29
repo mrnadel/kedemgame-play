@@ -1,1 +1,1 @@
-{"build": "d749b2fd1ac7", "commit": "e93bb413b2463479031be4af53b5f4c0d345a52f", "changes": ["Lists made again", "Nothing in a fight flashes the whole screen: no red pulse when hurt, no pale frame on a crit or parry, no ligh", "Damage is whole numbers; a weapon card's DPS measured again"]}
+{"build": "1d06aa397f10", "commit": "07e3fdee1c66d8c149ea9b2fd739477b5c79ef59", "changes": ["Spear: the crit mark of a thrust is back (a comment had hidden it)", "The spear: quick thrusts that run through every foe in line, a gold streak along the thrust, struck foes held "]}
