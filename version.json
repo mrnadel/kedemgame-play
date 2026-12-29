@@ -1,1 +1,1 @@
-{"build": "6b47890793b8", "commit": "b19e588e7d507173e12e1e73948719d287ee37fb", "changes": ["The dodge roll is a round ball that turns evenly and comes up out of a crouch", "Shift never rolls while an item card is showing: it is the compare key (fb 20261229-132550)"]}
+{"build": "bab067b89f53", "commit": "af02ac39a70ccadef47084977380b1b50726f839", "changes": ["Ammo row over the bow slot shows only on hover, and pops as a warning when a shot leaves it low (feedback 2026"]}
