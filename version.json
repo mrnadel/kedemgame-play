@@ -1,1 +1,1 @@
-{"build": "1dc4d94face9", "commit": "d89c71c132b689722eadfbe4fa406d861208ae09", "changes": ["Generated lists after the merge", "Hero and mobs stand out from the walls: bodies keep their colour and light, bare back walls step back, rules s"]}
+{"build": "5aac67d13f3d", "commit": "b11c3474578f40b10d524830d44fcdbc80957340", "changes": ["Lit bodies that overlap no longer shine through each other"]}
