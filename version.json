@@ -1,1 +1,1 @@
-{"build": "bab067b89f53", "commit": "af02ac39a70ccadef47084977380b1b50726f839", "changes": ["Ammo row over the bow slot shows only on hover, and pops as a warning when a shot leaves it low (feedback 2026"]}
+{"build": "3ca2ce9827e4", "commit": "6eeff2b1c272bd264144474cb22b7d1a3d5a596c", "changes": ["Only a legendary find is held over his head; rare and epic keep their bell", "Fruit on trees is about four times scarcer: one tree in three bears, 1 to 4 pieces; honey trees hold two"]}
