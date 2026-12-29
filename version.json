@@ -1,1 +1,1 @@
-{"build": "f618753719ad", "commit": "fc0f0f7498e1123acba26a80bbfc7d23d0905bb3", "changes": ["The world goes on 30 times a second on High and Medium for everyone (?hitick=0 = as before); not on a 60 Hz sc"]}
+{"build": "feb605b03b38", "commit": "7aa4c48b2735ebd0e53386781a7ea12c3eadaf82", "changes": ["Map shows only cities you have seen, no far-city or Something-huge teasers (fb 20261229-065406)"]}
