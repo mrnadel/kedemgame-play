@@ -1,1 +1,1 @@
-{"build": "1598f72de359", "commit": "0c59813d911bba84a4c22e97aa42278e49628e14", "changes": ["The last chance is asked by the save itself", "Momentum, after Dead Cells: three kills in a row give a rush of speed, and a blow that would kill him leaves a"]}
+{"build": "3d21084efc12", "commit": "dccc077597dcc92307f57df3c024d52a0f1d1c09", "changes": ["Fog: how many textures a shader may use is asked once, not in every second picture"]}
