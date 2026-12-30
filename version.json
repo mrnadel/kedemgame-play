@@ -1,1 +1,1 @@
-{"build": "903c0984f96b", "commit": "0536b5be2921e3bbe37292001fd8d785912730b6", "changes": ["Zoom out: glide report, the green line is the waystone's beam; held patch file removed", "Zoom out: the first frame of the glide leaves to the later ones what is not seen yet (held patch, on a branch "]}
+{"build": "6fa7a696101a", "commit": "ce18353a61d0b4671fe65028dcc63ec76cd4f9c3", "changes": ["A dungeon no longer lays the wild hill back over the boss's home that stands on its rooms"]}
