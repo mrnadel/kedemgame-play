@@ -1,1 +1,1 @@
-{"build": "32b7941789d7", "commit": "4ce569d680dffb1a4387c275cbdfda0e6bcd869f", "changes": ["Bear's cave: big enough for the bear the whole way; the bear runs in"]}
+{"build": "12645d8a71db", "commit": "f98a2a8e279eab9d998518a0cc71110c7a10f15b", "changes": ["Two items can never share a picture: the build and lint stop on it; 32 items get a small picture made from the"]}
