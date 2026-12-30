@@ -1,1 +1,1 @@
-{"build": "e77ce8ee50c0", "commit": "275e9c0731ee3b2cc97869ea72fb5b01207b3e92", "changes": ["Villagers: posing by turns is off again until the owner has seen it (?vlshare=1.2 turns it on)", "Report: the city's step at night (perfwave9 cities)", "Perf rule: what fewer allocations can win", "Perf report: sorts of objects in a city, what the game allocates; allocs.js (perfwave9 cities)"]}
+{"build": "4ea7ea1173c0", "commit": "996e623e424a7c29cfc2c455f0998df4d655ed70", "changes": ["Water no longer leans on the empty air of a place where something else stands"]}
