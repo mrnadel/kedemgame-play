@@ -1,1 +1,1 @@
-{"build": "5a38acf295f1", "commit": "c15d6f956a001ccea8ff38af3443243b0d12b0f6", "changes": ["Shelter checklist: one row per part with round checkboxes that tick with a pop, a back wall, night wording"]}
+{"build": "ebaf034dbed4", "commit": "e64597b7c286070e10b9c39399e27a294dd2a296", "changes": ["Special rows: one wording for every row, and the convention written down", "Special rows on found Epics: nine for weapons and tools, three tiers"]}
