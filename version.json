@@ -1,1 +1,1 @@
-{"build": "1dab6fb8ec9f", "commit": "5ca61615656a1725d44ffae4985a5dd5950e8165", "changes": ["Bones note moved to the bones batch doc", "Placed bones look as in the bag: thighbone, tusk, jaw, skull, antler, heap and cairn too (fb 20261230-075009)", "Owner words: benches like everything placed, a bigger tree house"]}
+{"build": "c7b64b489c4d", "commit": "53385ec756af36b1220095f233bcd0c7582f8b4f", "changes": ["Owner words: the Lantern Pole carries the placed lantern", "Timestep: the number of world steps in a picture is set again (lost with a comment this morning)"]}
