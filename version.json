@@ -1,1 +1,1 @@
-{"build": "f74537989ca5", "commit": "bac70b55f3830372174e661947e3ab96fb3af24c", "changes": ["Owner words: the hanging lantern turns", "A giant tree that has stood stays where it stood (fb 20261230-082129)"]}
+{"build": "d9710020f332", "commit": "c7f62dc8727cb28a9f916e8f08a2f165bf8ad316", "changes": ["Owner words: the Lantern Pole froze the game (fixed)", "Fix: the Lantern Pole could freeze the game (a squeezed chain's link painter never ended); what hangs on a cha"]}
