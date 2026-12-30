@@ -1,1 +1,1 @@
-{"build": "b43666ba6f5e", "commit": "072eed76c7a1fb56a38015167e4e98c3c13761cc", "changes": ["Gear test: lava limit fits the new numbers; generated lists made again", "Damage types: every hit has one, armour cuts physical, each resistance its own from any source, weather too"]}
+{"build": "8384f66ec7dd", "commit": "6d143e2373e2989bd661b83c09e7780ae1dd2f18", "changes": ["Trailer v23: hide canopy, new lightning; notes", "A boss fight no longer sits behind the hotbar: the camera's lift stops at the HUD (fb 20261230-090224)"]}
