@@ -1,1 +1,1 @@
-{"build": "b768eed184c1", "commit": "966e40cb176925864e8dc9f2e291814562f89f37", "changes": ["The last minutes name a failed glide worker however short it was, and every reason"]}
+{"build": "e9e24136fb2a", "commit": "d1b706a287850f8f5be5099ae0719c7bb1592059", "changes": ["City light: a lamp's light is built once, not at every step of the light's window", "Area table"]}
