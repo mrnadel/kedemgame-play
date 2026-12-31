@@ -1,1 +1,1 @@
-{"build": "cc06c41feec8", "commit": "1221a577301e7e81e31b8334d23a0088072c67a3", "changes": ["Co-op unit tests: the small stand-in game has Combat.crit, which blows read since the crit change", "Co-op: water or lava only one player sees is put right, also where the other has none"]}
+{"build": "1576998e70e3", "commit": "5860bce0271291e43e450bd7bdd2720cf928b6d0", "changes": ["Tool index", "Cave lion: he dies on the ground and nothing slides in a wind-up", "The glide comes back .2 s after a worker fault (was 3 s, then 15), and does not stop at the first dive: the wa"]}
