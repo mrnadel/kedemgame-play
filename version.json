@@ -1,1 +1,1 @@
-{"build": "1576998e70e3", "commit": "5860bce0271291e43e450bd7bdd2720cf928b6d0", "changes": ["Tool index", "Cave lion: he dies on the ground and nothing slides in a wind-up", "The glide comes back .2 s after a worker fault (was 3 s, then 15), and does not stop at the first dive: the wa"]}
+{"build": "25a2fb8220db", "commit": "38d8a0c6d831ecce23da5a2bf89f19a616372635", "changes": ["Tool list rebuilt", "Tool index", "The light goes with every step while a torch moves, in heavy pictures too"]}
