@@ -1,1 +1,1 @@
-{"build": "9c01eb427abf", "commit": "42c52766891cf670173bf101e67cf1e55d75e421", "changes": ["Under water from the start: the card paints the water (27 to 9 ms); situations nobody had measured; ?preswater"]}
+{"build": "026ea9e6260f", "commit": "daa21c639030112f5c2d9fc60661bf934b4be66d", "changes": ["Deep canyons keep the far country in view; no dark columns in the deep sea (clips ignore the depth check's mar"]}
