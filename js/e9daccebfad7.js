@@ -12,6 +12,8 @@
 .gdinv{position:fixed;inset:0;z-index:50;font-family:var(--font);color:var(--text,var(--c-text));pointer-events:none;
   --ip:var(--panel,rgba(12,10,22,.72));--il:var(--line,var(--c-tray-lip));--im:var(--muted,var(--c-dim));--slot:44px;--isz:32px}
 @media (min-width:1600px){.gdinv{--slot:48px;--isz:32px}}
+/* shut, its 400 boxes stay laid out but behind an empty clip: the browser went through them at every mouse move (perfwave9 page: 1.4 -> .6 ms a made picture with a moving mouse). .3 s: it folds up first (over by .2). Not content-visibility: that opened 2 ms slower */
+.gdinv:not(.open),.gdcraft:not(.open){clip-path:inset(0 100% 100% 0);transition:clip-path 0s .3s}
 .gdinv .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,rgba(7,6,12,.18),rgba(7,6,12,.55));opacity:0;transition:opacity .14s ease}
 .gdinv.open{pointer-events:auto}
 .gdinv.open .shade{opacity:1}
