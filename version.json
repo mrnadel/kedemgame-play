@@ -1,1 +1,1 @@
-{"build": "9e80faeb1059", "commit": "34b2d97cd65b8e2329f5557bdf3f23bc8b29400d", "changes": ["Finds: a villager's finds of the day as a new trader row, item registry again", "Found things: one pool for chests, mobs and traders, with themes; no more torches, gemstones and worn spears i", "Areas: what the card is sent, 31 December"]}
+{"build": "c46bb796fab5", "commit": "6d0377ac068c3b103ce1e277aa741e146a56ee1e", "changes": ["Lion's arena: one flat floor, no props, no other animals; the quest arrow ends at the beast"]}
