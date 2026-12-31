@@ -1,1 +1,1 @@
-{"build": "026ea9e6260f", "commit": "daa21c639030112f5c2d9fc60661bf934b4be66d", "changes": ["Deep canyons keep the far country in view; no dark columns in the deep sea (clips ignore the depth check's mar"]}
+{"build": "0d60a27c28f1", "commit": "6866a3a23f6139dc64029272d8c1fc313abde65b", "changes": ["Gliding: the look at a big tree and the lit edge of the ground take their time in the picture that is not draw", "Tool and params lists", "gate: a table of several builds side by side; the search stops when the whole range shows no rise"]}
