@@ -1,1 +1,1 @@
-{"build": "f63171310da1", "commit": "4e3e56ff134ce361a456da80af89643f98e00f9b", "changes": ["Gliding: great buildings are ready before he comes, none is raised in one picture; a place no longer vanishes "]}
+{"build": "00a65c033035", "commit": "46ade6a790e9e9511e8ba218a730b5446e8ff530", "changes": ["Card: the light's canvas goes over only when it is new, the ground's glow is laid only where something glows, ", "The quest arrow stays off for the whole fight, also on a zoomed-in screen", "The black line check reads the wild animals again"]}
