@@ -1,1 +1,1 @@
-{"build": "3c2ceb9ed41e", "commit": "1d111419ee865aaaf1cca208bf64186967ab45c8", "changes": ["The glide in water (?preswater=1, off): no second outline under water; films for the owner, and the tool that "]}
+{"build": "4e33b7a8564c", "commit": "26c0853eaec0871f0433b45eae5db477ca7c31c2", "changes": ["Merge origin/main into claude/perf9-walk", "Save: the bag is copied in the same step as the ground, so a crash never doubles what was mined; savecut.js pr", "Moments: the chest and the bag lay themselves out once, and the menu's small picture comes from the card witho"]}
