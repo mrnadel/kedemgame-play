@@ -1,1 +1,1 @@
-{"build": "a779a67bc05b", "commit": "54448d6d41f13857003f991624563a4b61054b8f", "changes": ["Boss dens and mushroom caverns are whole on a phone; the eagle test stands on dry ground"]}
+{"build": "c86e7453cb5c", "commit": "cf1f496e3ef23865001326b8ce2c3dc8055d4c4d", "changes": ["Areas F and J", "perfwave9 J: the kill trial of drawing in a worker: walking works, digging stuck", "World layer back on the card .2 s after a bad call (was 2 s); a check and a lint that nothing throws it off"]}
