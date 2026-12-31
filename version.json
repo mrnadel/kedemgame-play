@@ -1,1 +1,1 @@
-{"build": "840092866b5d", "commit": "47241213e5503ec1ec9427ec6498de7cd78b1d5a", "changes": ["Round flat fills are kept as pictures like text; the ship's ball is painted only when it changed; tools/perf2/", "Fast digging: scenes digfast, digfastdeep, digstop with real input, and pictures over 12, 25, 50 ms a minute i"]}
+{"build": "de26854b992f", "commit": "a64c35c2b8587f2e46762a1949688c724cd30794", "changes": ["The step and its drawing in two pictures is on: a third to a half fewer stops on a walk; rule: light and shado"]}
