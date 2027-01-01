@@ -1,1 +1,1 @@
-{"build": "62c506713ca7", "commit": "2e044f1078f4815885f2ac158c94714e04884795", "changes": ["Furniture asks where plants are before it is searched (city .1 to .2 ms a picture); Foliage.any", "New hero in 3D: one clean black outline beside a fire, a lamp or a torch"]}
+{"build": "eb1502bc4d7c", "commit": "9399287a9db534ed422c8538041b48e7d659004a", "changes": ["A herd is not set down in view of one who runs into its land", "The limit of sprite pictures by number stays off: an hour measured, and the split of render and update written"]}
