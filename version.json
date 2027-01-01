@@ -1,1 +1,1 @@
-{"build": "f79e75201782", "commit": "7431c2abb22b06a5deeeedb24fb1cbfe7c145daa", "changes": ["The fog on back walls keeps the cells it read (.06 ms a picture walking); perf rule: swing.js in both orders", "perfwave9 zoom3: the totals, and what was left"]}
+{"build": "54553d897849", "commit": "da304b7991333c68af123b5f5b9ae92b277500be", "changes": ["Giant trees are whole before they are in view: 2560 px of ground in a loop of 4096 (8 GB and more); checks no ", "Handoff: where each stands"]}
