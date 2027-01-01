@@ -1,1 +1,1 @@
-{"build": "c340768fd906", "commit": "4724168421423e261643aeb0f7036b9a9299f125", "changes": ["The shut crafting window looks at the recipes again only when one can now be made or no longer, in pictures th"]}
+{"build": "20f93ce62b23", "commit": "4361edc764a1ef14f2ced963c207e24719c150c5", "changes": ["Fast run: a picture that caught up steps and came out longer than they are worth leaves fewer to the next ones", "Handoff: the shut panel done"]}
