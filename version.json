@@ -1,1 +1,1 @@
-{"build": "ae31b9448e9f", "commit": "3fd702d817458e3117ee4c2c7627034d6f028648", "changes": ["Perf: nothing is looked for again until something changed (save columns, ore glint, ground line, boss chests, "]}
+{"build": "1129f1f04578", "commit": "e0f438ad32b1d5d392e9729249d62de1a8ac785b", "changes": ["Tool list: swing.js, holescenes.js", "Tool list as built", "The fog walks only where there is fog, and reads only the ground that is new (.1 to .2 ms a picture at zoom 3,", "The long pictures at zoom 3: what they are, and three ways of splitting them that show him nothing more"]}
