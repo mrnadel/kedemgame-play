@@ -1,1 +1,1 @@
-{"build": "0408dcecccb8", "commit": "fc612966f4d6b5e68013a2b10421d6a6acaec351", "changes": ["Auto uv: the small start world's scan no longer runs on through the planet"]}
+{"build": "aea9e4e6d46a", "commit": "9f3cc2337d29a89bf68b748fb93195b498d4f400", "changes": ["Handoff: auto uv done, work for nothing next", "Fast run: a piece of ground the worker was not asked for yet waits for it, the page no longer makes it in the "]}
