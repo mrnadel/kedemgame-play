@@ -1,1 +1,1 @@
-{"build": "2a700ac91957", "commit": "d1ade345b20fe5bc4e78293bf5e5a76ef187b546", "changes": ["Villagers walk in from the edge when their village is laid out, they are no longer set down in view"]}
+{"build": "974ad91b8d9d", "commit": "06f2e11abb46fefe06a8cd3a22a54bc9460bce13", "changes": ["SpriteMem: a limit by number of pictures (?sprmany, off); pacelab.js MAKERS and FRESH; cvgc.js: what live canv", "Fast run: how often a column is worked on, a hill and the city; fastrun.js AT=village|hill", "New hero in 3D: ore over his head pays again when he digs it"]}
