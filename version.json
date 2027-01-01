@@ -1,1 +1,1 @@
-{"build": "54553d897849", "commit": "da304b7991333c68af123b5f5b9ae92b277500be", "changes": ["Giant trees are whole before they are in view: 2560 px of ground in a loop of 4096 (8 GB and more); checks no ", "Handoff: where each stands"]}
+{"build": "62c506713ca7", "commit": "2e044f1078f4815885f2ac158c94714e04884795", "changes": ["Furniture asks where plants are before it is searched (city .1 to .2 ms a picture); Foliage.any", "New hero in 3D: one clean black outline beside a fire, a lamp or a torch"]}
