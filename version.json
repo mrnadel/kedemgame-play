@@ -1,1 +1,1 @@
-{"build": "ed2b53247f72", "commit": "77c7c1acfb9a5ed02cf553e068bbd71cc2fe9a6b", "changes": ["New hero in 3D: he no longer flashes black at a jump, a landing or in a roll in rooms and caves"]}
+{"build": "c340768fd906", "commit": "4724168421423e261643aeb0f7036b9a9299f125", "changes": ["The shut crafting window looks at the recipes again only when one can now be made or no longer, in pictures th"]}
