@@ -1,1 +1,1 @@
-{"build": "974ad91b8d9d", "commit": "06f2e11abb46fefe06a8cd3a22a54bc9460bce13", "changes": ["SpriteMem: a limit by number of pictures (?sprmany, off); pacelab.js MAKERS and FRESH; cvgc.js: what live canv", "Fast run: how often a column is worked on, a hill and the city; fastrun.js AT=village|hill", "New hero in 3D: ore over his head pays again when he digs it"]}
+{"build": "ae31b9448e9f", "commit": "3fd702d817458e3117ee4c2c7627034d6f028648", "changes": ["Perf: nothing is looked for again until something changed (save columns, ore glint, ground line, boss chests, "]}
