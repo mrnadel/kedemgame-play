@@ -1,1 +1,1 @@
-{"build": "30f8a618b912", "commit": "c1ccdff74a0101a57e04fc3044419f45758af106", "changes": ["leaveout.md: what the systems that do not change play cost, one by one and together", "Hero 3D: after a fight he stands on both feet, no shoe in the ground"]}
+{"build": "f79e75201782", "commit": "7431c2abb22b06a5deeeedb24fb1cbfe7c145daa", "changes": ["The fog on back walls keeps the cells it read (.06 ms a picture walking); perf rule: swing.js in both orders", "perfwave9 zoom3: the totals, and what was left"]}
