@@ -1,1 +1,1 @@
-{"build": "9d4ebb3ecbf7", "commit": "85eff0693f7aebb4c8e44f4f3bbf10ecc7469c82", "changes": ["The light no longer keeps leaves and rock that are gone: joined trees, dug columns and wiped trees tell it", "popin.md: long pictures, memory clean-ups and saves with the loop of 4096"]}
+{"build": "ec3c6ba88f0b", "commit": "1eeb7a51b47a0edc392e2dae2a59ea664e7de4a9", "changes": ["Carried lamps: a footprint 13 to 23 % cheaper, the same numbers (whole rows copied, rock passed over, leaf fac"]}
