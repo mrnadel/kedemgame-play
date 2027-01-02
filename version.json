@@ -1,1 +1,1 @@
-{"build": "6349a598a035", "commit": "5516b1a64763b910b557c83070f8492d150dcd08", "changes": ["Mobs: the planner reads the ground as bits, unseen rigged bodies keep their last picture"]}
+{"build": "731a01105530", "commit": "d5f5b05ae9bbcccd2befd17c80d0766ba21e8613", "changes": ["New body (in 3D), version 100: moves, blows, tools, held things, throws, rest and signs in one; the picture is"]}
