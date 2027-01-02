@@ -1,1 +1,1 @@
-{"build": "815a323759d0", "commit": "7bc60f24f2f559036a3cbf90e555ebbb03971221", "changes": ["Trees: whoever takes crown cells away says so; a crown's dropped crumbs no longer come and go; the repair look"]}
+{"build": "e6adab27f83a", "commit": "8c89d048b0ed49cadb6bf2739aaa6f6486064173", "changes": ["Render trial 2: digging works in a worker, both threads together bring nothing", "Light of a crowd: a lamp's checksum only when it stays (.3 ms a picture with 100 creatures); plants round buil"]}
